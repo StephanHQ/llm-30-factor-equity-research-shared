@@ -1,0 +1,31 @@
+// Type checking, enforced in CI (.github/workflows/ci.yml): `pyright` must
+// report 0 errors. Introduced 2026-10-05 at 2,055 errors in this mode, 454 of
+// them in production code; all fixed, none suppressed by a blanket ignore.
+{
+  "include": ["src", "scripts", "main.py", "tests"],
+  "pythonVersion": "3.14",
+  "venvPath": ".",
+  "venv": ".venv",
+  "typeCheckingMode": "standard",
+  "executionEnvironments": [
+    {
+      // Tests drive the code with test doubles that are deliberately not the
+      // declared types (MeasuringRouter for LLMRouter, SimpleNamespace reports,
+      // **kwargs fixtures, overrides that take **kwargs). Argument, call and
+      // Optional checks would flag the doubles, not defects; everything else
+      // -- unknown attributes, undefined names, unbound variables, assignment
+      // types -- is still checked here, which is what catches a stale test.
+      "root": "tests",
+      "extraPaths": ["."],
+      "reportArgumentType": "none",
+      "reportCallIssue": "none",
+      "reportOptionalMemberAccess": "none",
+      "reportOptionalSubscript": "none",
+      "reportOptionalOperand": "none",
+      "reportOptionalIterable": "none",
+      "reportOperatorIssue": "none",
+      "reportIncompatibleMethodOverride": "none"
+    },
+    {"root": "."}
+  ]
+}

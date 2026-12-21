@@ -1,0 +1,9 @@
+{
+  "as_of_date": "2021-02-11",
+  "regime": "EXPANSION",
+  "regime_rationale": "No crisis/recession/stagflation/boom trigger on a complete read (VIX=21.25, real-time recession probability 0.3% for 2020-12 as published (Chauvet-Piger, FRED RECPROUSM156N); as published on the analysis date, NBER had dated this contraction from 2020-03 and had not dated its end -- it names turning points months after them, so this says no trough had been dated yet, not by itself that output was still falling, CPI YoY=1.37, CAPE=34.51)",
+  "cape_provenance": "REAL",
+  "degraded_to_static_default_fields": [
+    "carbon_price_yoy_pct"
+  ]
+}

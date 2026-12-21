@@ -1,0 +1,43 @@
+# Python / Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest / Cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment Variables
+.env
+.env.local
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Reports, PDFs & Zip Archives
+reports/
+freehomes/
+freehomes.zip
+*.pdf
+*.zip
+.cache/
+*.sqlite
+*.sqlite3
+*.duckdb
+*.duckdb.wal
+scratch/
+
+# Runtime LLM step-response cache (src/router/llm_steps.py). Keyed on
+# (ticker, as_of_date, step, prompt-hash) and rebuilt on demand -- not source.
+_cache/
+filings/
+
+# The owner's private working notes
+LENS_PLAN.md

@@ -1,0 +1,12 @@
+# Development and CI tools, on top of the runtime dependencies. Edit this by
+# hand; install from requirements-dev.lock (see requirements.txt for the
+# scheme), which pins the runtime closure and these tools together:
+#   pip install --require-hashes -r requirements-dev.lock
+-r requirements.txt
+
+pytest>=9.1.1          # the suite (tests/); hits live providers by design
+packaging>=26.3        # tests/test_dependency_lock.py reads the lock files with it
+curl-cffi>=0.16.0      # tests/conftest.py blocks yfinance's transport in the offline tier
+pyright>=1.1.414       # type checking, enforced in CI (pyrightconfig.json)
+pandas-stubs>=3.0.5.260914  # pandas' own type stubs, matching pandas 3.0.x, for pyright
+uv>=0.12.23            # resolves and hashes the lock files (scripts/lock_dependencies.sh)

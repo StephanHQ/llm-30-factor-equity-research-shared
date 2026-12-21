@@ -1,0 +1,354 @@
+{
+ "_README": "Florian Homm's own 30-step methodology, extracted verbatim from freehomes/course-pdf-34.pdf ('FLORIAN HOMM-SCORING-MODELL', sections 4.1.1-4.3.10): what each step asks. The six case-study PDFs (36-41) are the WORKED EXAMPLES of applying it; tests/data/homm_case_studies.json names them. German is kept verbatim rather than paraphrased: it is the source of truth, and every paraphrase in this codebase so far has drifted from what it claimed to summarise. His grading bands ('Punktevergabe', scoring_bands_de) were removed on 2026-10-15 (user decision: the engine grades nothing); the course PDF still holds them.",
+ "steps": {
+  "1": {
+   "name": "Sector Wind / Market Environment",
+   "title_de": "Wie ist das aktuelle Marktumfeld und gibt es der Branche Rücken- oder Gegenwind?",
+   "analyst_questions_de": [
+    "Wie entwickelt sich das BIP?",
+    "Wie verhalten sich die Zentralbanken bezüglich der Leitzin sentscheidungen und Geldmenge?",
+    "Wie entwickelt sich die Inflation?",
+    "Wie entwickelt sich die Arbeitslosenquote sowohl in der regio nalen als auch globalen Weltwirtschaft?",
+    "Wie entwickeln sich die Inventare der Unternehmen?",
+    "Wie entwickeln sich die Profitmargen der Unternehmen?",
+    "In welcher Phase befindet sich der Kreditzyklus?",
+    "Wie entwickelt sich die Auftragslage der Unternehmen?",
+    "Wie entwickelt sich die Konsumentenerwartung?",
+    "Kann ich die aktuelle Phase in eine Expansion, Boom, Rez ession, Depression oder Stagflation einteilen?",
+    "Deuten Indikatoren auf einen Wechsel des Zyklusabschnitts hin (kurz-, mittel- oder langfristig)?",
+    "Bietet das aktuelle Marktumfeld Rückenwind oder eine Gefahr für die gegebene Branche?"
+   ]
+  },
+  "2": {
+   "name": "Demographics of the Market",
+   "title_de": "Wie ist die Demografie des relevanten Marktes und wie wirkt sich diese auf die Nachfrage aus?",
+   "analyst_questions_de": [
+    "Wie ist die aktuelle Lage der Branche?",
+    "In welche Phase befindet sich die Branche und der Markt? (Na chfrage > = < Angebot?)",
+    "Wie groß ist der adressierbare Markt und welche Faktoren spielen eine Rolle?",
+    "Einkommen",
+    "Altersgruppe",
+    "Geschlecht",
+    "Kulturelle Vorlieben",
+    "Psychologische Gesundheit",
+    "Sonstiges",
+    "Surft die Branche auf einem säkularen Trend?",
+    "Wie hoch ist die durchschnittliche jährliche Wachstumsrate?"
+   ]
+  },
+  "3": {
+   "name": "Money Flows & Valuation Multiples",
+   "title_de": "Wohin fließt aktuell und in naher Zukunft Geld?",
+   "analyst_questions_de": [
+    "Wie verhalten sich die Zentralbanken bzgl. der Geldmenge?",
+    "Welche Sektoren-ETFs erhalten am meisten Zu- und Abflüsse?",
+    "Wie hoch ist das Volumen der Unternehmenstransaktionen?",
+    "Wie entwickeln sich PE- und VC-Investitionen in dieser Branche?",
+    "Drängen sich Intermediäre in den Markt? (Intermediation)",
+    "Werden Intermediäre gänzlich eliminiert? (Disintermediation)",
+    "Werden alte Intermediäre von neuen verdrängt bzw. zurückgeholt? (Reintermediation)",
+    "Steht ein De- bzw. Re-Rating bevor?"
+   ]
+  },
+  "4": {
+   "name": "Key Correlations (Macro Drivers)",
+   "title_de": "Welche Kern-Korrelationen weist die Branche auf und wie wirken sich diese auf mein Investment aus?",
+   "analyst_questions_de": [
+    "Wie stark korreliert die Branche mit der Geldmenge am Markt?",
+    "Wie sehr ist meine Branche vom realen Wirtschaftswachstum abhängig?",
+    "Wie stark ist die Branche von der Inflationsrate betroffen?",
+    "Wie stark korreliert die Branche mit der Konsumentennach frage?",
+    "Wie stark korreliert die Branche mit den Leitzinsen?",
+    "Kann es bald zum Bruch einer wichtigen Korrelation kommen, die für die Branche oder das Unternehmen sehr wichtig ist?"
+   ]
+  },
+  "5": {
+   "name": "Key Bandranges & Mean Reversion",
+   "title_de": "Wie sind die aktuellen makroökonomischen Kern-Bandbreiten und wie wirken sich diese auf meine Branche aus?",
+   "analyst_questions_de": [
+    "Auf welchem Level befinden sich die Leitzinsen im Vergleich",
+    "zu ihrer historischen Bandbreite und ihrem Mittelwert?",
+    "Wie ausgeprägt ist die Q-Ratio für den Gesamtmarkt?",
+    "Wie entwickelt sich die Buffet-Ratio?",
+    "Wie entwickelt sich die (Shiller) PE-Ratio?",
+    "Wie entwickelt sich die P/S-Ratio der Branche?",
+    "Wie entwickelt sich die Dividendenrendite?",
+    "Sind diese Kennzahlen an ihren jeweiligen Maxima oder Minima?"
+   ]
+  },
+  "6": {
+   "name": "Key Industry Success Factors",
+   "title_de": "Was sind die eigentlichen Kern-Erfolgsfaktoren der Branche, Industrie oder lokalen Volkswirtschaft?",
+   "context_de": "(positives oder negatives Momentum) Neben dem Erfolgsfaktor der Gewinnentwicklung ist es noch viel wichtiger, die genauen Erfolgsfaktoren jeder Branche herauszuarbeiten und gleichzeitig zu analysieren, wann es als Investor am günstigsten ist, in die jeweiligen Branchen zu investieren. Es ist wichtig, sich vor Augen zu führen, wann eine Branche die tatsächlich größten Erfolge verzeichnen kann. Hier muss nun erörtert werden, ob Industrien, Branchen, Länder sowie Währungen ein positives bzw. negatives Momentum haben und wie sich dieses auf die zu analysierende Branche auswirkt.",
+   "analyst_questions_de": [
+    "Wird ein positives oder negatives Momentum durch eine der folgenden Faktoren geschaffen?",
+    "Industrie",
+    "Branche",
+    "Land",
+    "Politik",
+    "Währung"
+   ]
+  },
+  "7": {
+   "name": "Macro Risk-Reward (CRV-Macro)",
+   "title_de": "Wie hoch ist mein Chancen-Risiko-Verhältnis auf Basis eines Top-down-Ansatzes?",
+   "analyst_questions_de": [
+    "Wie interpretiere ich die Marktindikatoren?",
+    "Sind der Sektor und die Branche des Unternehmens eher offensiv oder defensiv?",
+    "Wie hoch ist das Marktbeta?",
+    "Besteht das Risiko einer Korrektur oder gar eines Crashs? Wenn ja, wie hoch ist der mögliche Drawdown?"
+   ]
+  },
+  "8": {
+   "name": "Global Cost Trends (Input Squeeze)",
+   "title_de": "Wie ist der aktuelle makroökonomische Trend und wie wirkt sich dieser auf meine Branche aus?",
+   "analyst_questions_de": [
+    "Wird die Wirtschaft durch Zentralbanken oder hohe politische Organisationen manipuliert?",
+    "Wie hoch ist der Anteil der Zombiefirmen in der Wirtschaft?",
+    "Wird die Branche von lokalen oder globalen Entwicklungen beeinflusst?",
+    "Entsteht ein Druck durch Zins-, Währungs- oder Inflationskosten?",
+    "Wie stark ist die Branche / das Unternehmen von Materialkosten betroffen?",
+    "Wie stark ist die Branche / das Unternehmen von Arbeitslohnkosten betroffen?",
+    "Wie stark ist die Branche / das Unternehmen von sonstigen Inputkosten betroffen?",
+    "Führen diese Entwicklungen zu einem virtuosen (positiv), vitiösen (negativ) oder einem neutralen globalen Trend?"
+   ]
+  },
+  "9": {
+   "name": "Government Involvement",
+   "title_de": "Wie stark ist die Beteiligung der Regierung am Markt und hat dies positive oder negative Folgen für die Branche?",
+   "analyst_questions_de": [
+    "Nimmt die Regierung eines Landes vermehrt Kredite auf und verdrängt private Kredite?",
+    "Wie viel Prozent des BIPs (oder der Staatseinnahmen) beträgt die Verschuldung des Staates?",
+    "Wie hoch ist die Staatsquote des fokussierten Marktes?",
+    "Verdrängt der Staat offensichtlich gewisse privatwirtschaftli che Branchen?",
+    "Erhöht der Staat die Steuern, um soziale Projekte zu fördern (die ebenso von der Privatwirtschaft übernommen werden können)?",
+    "Hat der Staat eine monopolistische Machtstellung in gewissen Branchen, die keinen Eintritt von Privatunternehmen erlau ben?",
+    "Wirken sich Subventionen positiv auf eine Branche aus?",
+    "Wie stark prägt der Staat die Bevölkerung?"
+   ]
+  },
+  "10": {
+   "name": "Ideology & Leadership",
+   "title_de": "Wie wirken sich ideologische ESG-Zielsetzungen auf die Wirtschaft einer Region aus und wie wirtschaftlich effizient agiert die führende Regierung einer Region?",
+   "analyst_questions_de": [
+    "Führt (zukünftig geplante) ESG-Propaganda zu negativen wirtschaftlichen Konsequenzen?",
+    "Besitzen ganze Branchen (fälschlicherweise) negative Images aufgrund von unbedachten ESG-Kampagnen?",
+    "Sind Branchen nur regional oder auch global betroffen?",
+    "Gibt es sonstige Ideologien, die sich auf den Markt auswirken (siehe Theme- und Meme-Aktien)?"
+   ]
+  },
+  "11": {
+   "name": "Peer Group Valuation",
+   "title_de": "Bewertung zur Peergroup (Auf Basis Kern-Bandbreiten R2, historische Relationen)",
+   "analyst_questions_de": [
+    "Ist das Unternehmen in den klassischen Bewertungskennzahlen (KGV; KUV; (immaterieller) K/B; EV/Umsatz oder K/FCF) attraktiver bewertet als die Konkurrenz?",
+    "Ist das Unternehmen in branchenspezifischen Bewertungskennzahlen attraktiver bewertet als die Konkurrenz?",
+    "Wo befinden sich die relativen Unternehmenskennzahlen in Relation zur historischen Bandbreite?"
+   ]
+  },
+  "12": {
+   "name": "Value Creator vs. Destroyer",
+   "title_de": "Wertzerstörer, Werterhalt, Wertschöpfer (Trade, MT, LT)",
+   "analyst_questions_de": [
+    "Wie hoch ist die Dividendenrendite und wie entwickelt sich diese?",
+    "Wie steht der ROIC/ROCE zu den WACC?",
+    "Ist der CFROI > WACC?",
+    "Erwirtschaftet das Unternehmen einen nachhaltigen, anstei genden und positiven Cashflow und wie hoch ist die Cashflow-Rendite?",
+    "Ist das Unternehmen in der Lage, sich an den Markt anzupas sen und stetiges Wachstum zu erschaffen?",
+    "Führt das Unternehmen vermehrt Kapitalerhöhungen durch?",
+    "Führt das Unternehmen profitable neue Projekte durch oder handelt es sich um eine Diworsification?",
+    "Hat das Unternehmen eine hochqualitative Bilanz? (Cash/ Debt, Debt/Equity, Interest Coverage Ratio)",
+    "Ist die Wertschöpfung des Unternehmens je nach betrachtetem Zeitraum unterschiedlich (zyklisch)?"
+   ]
+  },
+  "13": {
+   "name": "Pricing Power & Moat",
+   "title_de": "Preismacht des Unternehmens (Porter 5 Forces plus Homm 5 Forces)",
+   "analyst_questions_de": [
+    "Wie hoch ist der Marktanteil des Unternehmens?",
+    "Hat das Unternehmen eine starke Marke?",
+    "Hat das Unternehmen ein solides und langlebiges Geschäfts modell?",
+    "Hat das Unternehmen einen First Mover Advantage?",
+    "Besteht eine Gefahr durch neue Anbieter?",
+    "Besteht eine Rivalität unter den bestehenden Anbietern?",
+    "Besteht eine Bedrohung durch Substitute?",
+    "Besitzen Kunden Verhandlungsstärke gegenüber dem Unternehmen?",
+    "Besitzen Lieferanten Verhandlungsstärke gegenüber dem Unternehmen?",
+    "Hat das Unternehmen solide Burggräben?",
+    "Immaterielle Vermögenswerte (Intangible Assets)",
+    "Wechselkosten (Customer Switching Costs)",
+    "Netzwerkeffekt (Network)",
+    "Kostenvorteile (Cost Advantages)",
+    "Sind die Informationen der anderen Markteilnehmer im Einklang mit den Informationen des Managements selbst? (Competitive Verification)"
+   ]
+  },
+  "14": {
+   "name": "PEG Opportunities",
+   "title_de": "Price-Earnings-Growth-Möglichkeiten Grundsätzlich sind Unternehmen mit hohen Wachstumsmög lichkeiten attraktiver als Unternehmen, die bereits am operati ven Limit agieren. Wachstum darf aber nicht mit höheren Ver lusten einhergehen. Optimalerweise sollte ein Unternehmen bei einem Umsatzwachstum steigende Deckungsbeiträge aufweisen, um nachhaltiges Wirtschaften zu ermöglichen. Unternehmen, die über mehrere Jahre zwar Ihren Umsatz steigern können, aber gleichzeitig sinkende Margen aufweisen, sind oft nicht besser als Unternehmen mit sinkenden Umsätzen. Dieser Punkt hängt stark mit der Demografie des Marktes zusammen. Es wird sich nun je doch auf ein einzelnes Unternehmen konzentriert. – Besitzt das Unternehmen Wachstumsmöglichkeiten in der Gewinnentwicklung?",
+   "analyst_questions_de": [
+    "Besitzt das Unternehmen Wachstumsmöglichkeiten in der Gewinnentwicklung?",
+    "Ist auch während schlechten Jahren Wachstum möglich?",
+    "Welche PEG-Ratio (mit Wachstum über 3 Jahre) weist das Unternehmen auf?"
+   ]
+  },
+  "15": {
+   "name": "NPV & Sum-of-the-Parts (DCF)",
+   "title_de": "NPV des Unternehmens & SOTP Neben dem Vergleich zur Peergroup ist es ebenso wichtig, den in neren Wert des Unternehmens ausgehend vom eigenen Betriebs fluss zu bestimmen. Das am weitesten verbreitete Model ist hierfür das DCF-Modell, mit welchem man die frei verfügbaren Cashflows in die Zukunft projiziert, diese anschließend abzinst und danach einen Unternehmenswert errechnen kann. Wie jedes Modell hat auch das DCF-Verfahren eindeutige Schwächen – sollte man al lerdings eher konservative Annahmen treffen, ist es dennoch eine gute und schnelle Methode, um grob den Wert des Unternehmens zu errechnen und Value Traps auszuschließen. Stellt eine einzel ne Sparte des Unternehmens einen besonders großen Anteil am Gesamtwert des Unternehmens dar oder ist besonders vielversprechend, so ist ein weiteres Mittel zur Ermittlung des Unternehmenswertes die Aufsummierung, die Summe der einzelnen Unterneh menssegmente, wenn diese einzeln ausgelegt oder verkauft werden würden. Wenn Unternehmen nach der Berechnung über diese Methode keine relevante Sicherheitsmarge zum inneren Wert aufweisen, deutet dies auf eine faire Bewertung am Markt hin. – Wie lautet die Bewertung mithilfe des DCF-Modells?",
+   "analyst_questions_de": [
+    "Wie lautet die Bewertung mithilfe des DCF-Modells?",
+    "Können einzelne Sparten durch vergangene M&A-Transaktionen oder Cashflowanalysen bewertet werden?",
+    "Stellen bestimmte (im-)materielle Vermögensgegenstände einen signifikanten Teil des Unternehmens dar?",
+    "Ist der implizierte Wert des Unternehmens höher oder niedriger als die aktuelle Marktkapitalisierung?"
+   ]
+  },
+  "16": {
+   "name": "Catalysts",
+   "title_de": "Wie steht es um einen Katalysator für meine These?",
+   "analyst_questions_de": [
+    "Gibt es einen internen/direkten Katalysator, der direkt vom Unternehmen ausgehen könnte?",
+    "Gibt es einen externen/indirekten Katalysator, der das Un ternehmen bzw. die Branche des Unternehmens betrifft?",
+    "Hat das Unternehmen Ten-Bagger-Potenzial oder die Möglich keit, sich zu einem Spawnerunternehmen zu entwickeln?",
+    "Tritt der Katalysator in einem angemessenen Zeitraum auf?",
+    "Welchen Effekt wird der Katalysator auslösen?"
+   ]
+  },
+  "17": {
+   "name": "Long or Short the Whole Company?",
+   "title_de": "7. Long oder Short the whole Company? (Buffett-Einstellung, Titel für eine lange Zeit halten) Empirische Studi",
+   "analyst_questions_de": [
+    "Verstehen sie das Geschäftsmodell des Unternehmens kom plett?",
+    "Würden Sie sich wohl damit fühlen, Gesamteigentümer des Unternehmens zu werden?",
+    "Würden Sie sich wohl damit fühlen, das Unternehmen über einen langen Zeitraum zu besitzen?",
+    "„Wären Sie dazu bereit, das Unternehmen zu erwerben, wenn die Börse morgen für 10 Jahre geschlossen sein sollte?“",
+    "Ist eine solide Sicherheitsmarge vorhanden?",
+    "Ist das analysierte Unternehmen ein Blue Chip, also ein großartiges Unternehmen mit einer starken Marke und mit sehr sol iden Aussichten oder rechtfertigt eventuell ein Spottpreis ein Investment in das Unternehmen?"
+   ]
+  },
+  "18": {
+   "name": "Downside Protection & Hedging",
+   "title_de": "Absicherungsmöglichkeiten (Index, Peers, unkorrelierte shorts/longs)",
+   "analyst_questions_de": [
+    "Korreliert die Position mit anderen, bereits im Portfolio enthaltenen Positionen?",
+    "Ist es möglich, die Position über eine eng korrelierte Gegenposition in einem Vergleichsunternehmen oder einem Index abzusichern?",
+    "Kann die Position über verschiedene Derivate abgesichert werden?",
+    "Wurde ein genauer Analyseprozess über potenzielle Hedges durchgeführt?"
+   ]
+  },
+  "19": {
+   "name": "Insider Action & Transparency",
+   "title_de": "Insider Action, Accounting-Qualität, Transpar enz und Unternehmenskultur Unternehmen, in denen die Führungskräfte und Insider Anteile am Unternehmen halten, performen oft besser als die Unterneh men, in welchen Insider keine oder nur wenig Anteile am Unter nehmen halten. Manager mit mehr Anteilen und erfolgsabhängi ger Vergütung haben demnach einen deutlich höheren Anreiz, den Unternehmenswert und damit ihr eigenes Vermögen aufzuwerten. Insiderkäufe oder -verkäufe werden oft als Smart Money bezeich net, da sie mit hoher Wahrscheinlichkeit klassifizierte Informatio nen besitzen. Die Transparenz eines Unternehmens hinsichtlich der Unter nehmensperformance ist ebenfalls ein wichtiger Punkt für jede Investmentposition. Manche Unternehmen versuchen bestimmte Kennzahlen gegenüber anderen hervorzuheben, um ihre Leistung im bestmöglichen Licht darzustellen. Das Problem ist, dass dies zu Situationen führen kann, in denen die Unternehmensleitung be stimmte Kennzahlen im Laufe der Zeit nicht mehr mitteilt bzw. nur mitteilt, wenn sie das Unternehmen positiv darstellen. Dieses Ver tuschen von ungünstigen Nachrichten ist sehr negativ zu werten, kann allerdings noch drastischer ausfallen, indem das Manage ment direkt auf Bilanzmanipulation zurückgreift. Unternehmen mit einer angesehenen Unternehmenskultur und Ideologie sowie einem zuverlässigen Management performen langfristig oft besser als die Konkurrenz. In einer mittlerweile stark vernetzten Welt ist es immer wichtiger, ein gutes Image zu besitzen. Daher sind Ratingplattformen wie Glassdoor oder Kununu von großer Bedeutung. Hoch qualifizierte Arbeitskräfte informieren und entscheiden sich oft auf Basis von Ratingplattformen, in welchem Unternehmen sie arbeiten möchten. Langfristig verlieren Unternehmen mit schlechter Unternehmenskultur Humankapital und rutschen qualitativ ab. Eine Konsistenz im Ranking ist über die Jahre wichtig. – Tätigen Insider vermehrt Käufe oder Verkäufe am Markt?",
+   "analyst_questions_de": [
+    "Tätigen Insider vermehrt Käufe oder Verkäufe am Markt?",
+    "Ist die Accounting-Qualität des Unternehmens transparent und konsistent?",
+    "Gibt es Bedenken bei der Transparenz des Unternehmens bzw. der Führungsebene?",
+    "Besitzen die Top-Manager einen Anteil am Unternehmen sowie eine angemessene und sinnvolle erfolgsabhängige Vergütung?",
+    "Sind Arbeitnehmer zufrieden mit der Unternehmenskultur und die jeweiligen Bewertungen legitim?"
+   ]
+  },
+  "20": {
+   "name": "Margin Squeeze & Expansion Trends",
+   "title_de": "Margin Squeeze, Margin-Expansion-Trends (Margin Squeeze, Margin-Expansion-Trends (Höhe- oder Tief punkt?))",
+   "analyst_questions_de": [
+    "Wie werden sich die Margen des Unternehmens kurz- und langfristig durch makroökonomische und mikroökonomische Einflussfaktoren entwickeln?",
+    "Weist das Unternehmen bessere Margen als die Konkurrenz aus?",
+    "Wie wirkt sich diese Situation auf meine Investmententschei dung aus?",
+    "Hat das analysierte Unternehmen oder die Konkurrenz die Möglichkeit, einen Margin Squeeze auszulösen?"
+   ]
+  },
+  "21": {
+   "name": "Bottom-Up Risk-Reward Ratio (CRV)",
+   "title_de": "Wie hoch ist das Chancen-Risiko-Verhältnis?",
+   "analyst_questions_de": [
+    "Beläuft sich mein Chancen-Risiko-Verhältnis in Angesicht der makroökonomischen sowie der firmenspezifischen Lage mindestens auf 3:1?",
+    "Wie verteilt sich das CRV innerhalb meines Portfolios über meine Assetklassen und Positionen? 4"
+   ]
+  },
+  "22": {
+   "name": "Probability of Success",
+   "title_de": "Wie wahrscheinlich ist es, dass meine These eintritt?",
+   "analyst_questions_de": [
+    "Ist es möglich Wahrscheinlichkeiten für verschiedene Sze narien zu berechnen?",
+    "Beläuft sich mein risikoadjustiertes CRV nach wie vor auf ein Verhältnis von mindestens 3:1? 4"
+   ]
+  },
+  "23": {
+   "name": "Algorithmic Screening & Greenblatt",
+   "title_de": "Validierung über ein KI-Programm oder die Greenblatt-Formel Ein entscheidender Punkt beim Aufstellen von Investmentthesen ist es, keine signifikante Information zu übersehen. Eine einfache Verifizierung für potenzielle Investmentthesen ist der Abgleich mit bereits veröffentlichten Analysen. Es sollte sich vergewissert werden, dass keine entscheidenden Katalysatoren oder fundamentale Unternehmensentwicklungen übersehen wurden, welche die eigene These annullieren könnten. Des Weiteren ist es sinnvoll, die eigene These mit einem KI-Programm abzugleichen, um sonstige Fehler in der These aufzudecken oder sich eine Bestätigung einzu holen. Für eine ebenso erfolgreiche, aber deutliche simplere Veri fizierung kann der Greenblatt-Check durchgeführt werden und die Investmentidee mit der Magic Formula von Greenblatt abgeglichen werden. Das Ziel dieses Verifizierungspunktes ist es nicht, Thesen über den Haufen zu werfen, die eine unterschiedliche Wertung wie der Markt aufweisen, sondern die Aufdeckung von Fauxpas, die zu – Verzerrungen in der Investmentthese führen können. – Unterstützt ein KI-Programm diese Investmentthese?",
+   "analyst_questions_de": [
+    "Verzerrungen in der Investmentthese führen können",
+    "Unterstützt ein KI-Programm diese Investmentthese?",
+    "Unterstützt der Greenblatt-Check die Investmentthese? 4"
+   ]
+  },
+  "24": {
+   "name": "Investment Horizon & Catalyst Timeframe",
+   "title_de": "Ist der Zeitraum für das Eintreffen meiner In vestmentthese angemessen und passt es zu meinem Anlagestil?",
+   "analyst_questions_de": [
+    "Ist die Investmentthese auf einen kurz-, mittel oder langfristi gen Zeitraum ausgelegt?",
+    "Passt der Zeitraum zu meiner Portfoliostrategie?",
+    "Passt der Zeitraum zur makroökonomischen Lage? 4"
+   ]
+  },
+  "25": {
+   "name": "Paradox Setup",
+   "title_de": "Liegt eine „Großartiges Unternehmen - schlechte Long-Investition“ oder „Schlechtes Unternehmen - schlechte Short-Investition“ Situation vor?",
+   "analyst_questions_de": [
+    "schlechte Long-Investition“ oder „Schlechtes Unternehmen",
+    "Bezieht sich die Analyse auf ein sehr gutes (schlechtes) Un ternehmen, welches jedoch ein schlechtes Investment darstellt?",
+    "Ungeachtet der aktuellen Qualität des Unternehmens: Recht fertigt der intrinsische Wert des Unternehmens ein Invest ment? 4"
+   ]
+  },
+  "26": {
+   "name": "Consensus Skew & Priced-in Growth",
+   "title_de": "Was ist bereits im Kurs abgebildet?",
+   "analyst_questions_de": [
+    "Wie viel der eigenen Investmentthese ist bereits im aktuellen Markt eingepreist?",
+    "Welche anderen Thesen sind bereits im Markt eingepreist?",
+    "Für sehr teuer (günstig) bewertete Unternehmen: Kann eine schlechte (gute) Nachricht bereits zu extremen Kursschwankungen führen? 4"
+   ]
+  },
+  "27": {
+   "name": "Cognitive Bias Audit",
+   "title_de": "Schleichen sich inhärente Verzerrungen ein?",
+   "analyst_questions_de": [
+    "Schleichen sich inhärente Verzerrungen ein, die auf Basis von emotionalen oder unterbewussten Gefühlen entstehen?",
+    "Wurden sämtliche Informationen",
+    "positive und negative Ar gumente",
+    "in die Punktevergabe mit einbezogen?",
+    "Wurden keine signifikanten harten Fakten und offensichtliche zukünftigen Entwicklungen übersehen?",
+    "Kommt es durch die Investition zu unbewussten Verzerrungen (Währungsrisiko, Small- oder Large-Cap-Bias, Induestrie-Bias)? 4"
+   ]
+  },
+  "28": {
+   "name": "Alpha Potential",
+   "title_de": "Ist die Wahrscheinlichkeit hoch, ein Alpha zu generieren?",
+   "analyst_questions_de": [
+    "Werde ich mit hoher Wahrscheinlichkeit ein Alpha gegenüber dem breiten Markt bei geringerer Volatilität erwirtschaften? 4"
+   ]
+  },
+  "29": {
+   "name": "Legal Information Edge",
+   "title_de": "Besitze ich einen legalen Informationsvorsprung?",
+   "analyst_questions_de": [
+    "Verstehe ich diese Anlage besser als andere?",
+    "Habe ich legal Informationen erworben, die andere nicht haben?",
+    "Werden diese Informationen optimal genutzt?",
+    "Wie hoch ist die Informationsabdeckung generell?",
+    "Wie transparent und zugänglich sind Informationen? 4"
+   ]
+  },
+  "30": {
+   "name": "Portfolio Covariance & Risk Contribution",
+   "title_de": "Auswirkung auf die Portfoliostruktur Die Portfoliostruktur ist immer ein signifikanter Punkt in der Aus wahl eines neuen Investments. Als Total-Return-Investor müssen Sie die Short-Quote Ihres Portfolios im Auge behalten und je nach der makroökonomischen Lage anpassen. Grundsätzlich ist es nicht immer sinnvoll, sich in zu viele Investments einer einzelnen In vestmentkategorie zu positionieren. Deshalb ist die Diversifikation innerhalb der verschiedenen Investmentkategorien ein entschei dender Faktor. Auch die Höchst- und Mindestanzahl, der insge samt im Portfolio enthaltenen Positionen sollte festgelegt werden. Kernpositionen sollten prinzipiell einen Anteil am Gesamtport folio von mindestens 5% aufweisen. Positionen mit geringerer Überzeugung sollten einen deutlich niedrigeren Anteil aufweisen. Sollte die analysierte Position nicht zur angepeilten Portfolio struktur passen, sollten entweder andere Positionen aufgestockt oder abgebaut werden, um die Zielstruktur des Portfolios nicht zu sehr zu verzerren. – Passt die neue Investmentposition in die angestrebte Portfoliostruktur?",
+   "analyst_questions_de": [
+    "Passt die neue Investmentposition in die angestrebte Portfoliostruktur? (Hinsichtlich der Risikopräferenz und Renditeerwar tung über Zeit)",
+    "Wie verändert sich die Portfoliostruktur durch die neue Posi tion?"
+   ]
+  }
+ },
+ "_repairs": [
+  "2026-09-28: the running page footer '<page> HOMM. FLORIAN HOMM-SCORING-MODELL' removed from 15.title_de, 19.title_de (PDF-extraction damage, verified against freehomes/course-pdf-34.pdf pages 21 and 24).",
+  "2026-10-15: scoring_bands_de removed from every step -- the engine grades nothing. The 2026-09-27 repair of their PDF-extraction damage went with them.",
+  "2026-11-25: 10.name 'Ideology & Leadership (Policy-Exposure)' -> 'Ideology & Leadership'. The parenthesis was the engine's policy-exposure framing, not his: his table names the step 'Ideologie, Führungsqualität' (course-pdf-34 p.6), his section asks about ideological ESG objectives and the leading government's efficiency (S4.1.10, pp.16-17)."
+ ]
+}

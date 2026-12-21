@@ -1,0 +1,47 @@
+{
+ "_README": "Florian Homm's six worked case studies (freehomes/course-pdf-36..41): the company, the listing it is analysed on (SYMBOL:MIC, src/dal/listings.py), the date he analysed it as of -- his own stated entry date, quoted verbatim in his text -- and the course PDF that holds his analysis. The engine is compared with that analysis by its CONTENT, step by step (scripts/compare_step_reasoning.py); it grades nothing (user decision 2026-10-15), and this file holds none of his scores, totals or directions. Until 2026-10-15 it was tests/data/homm_course_ground_truth.json and carried his 120 factor scores, re-extracted from the PDFs; homm_6_case_studies_scoring-v3.xlsx, a derived workbook, disagrees with the course on 29 of them. M8G was analysed at 2021-09-17 until 2026-10-25, a date his text never uses: his entry sentence is 'Das Unternehmen blockescence wurde am 09.06.2018 zu einem Kurs von 1,47 USD pro Aktie ... aufgenommen' (course-pdf-41), and on that date the company traded on Xetra as BCK.",
+ "cases": {
+  "LMT": {
+   "ticker": "LMT",
+   "listing": "LMT:XNYS",
+   "as_of_date": "2021-02-11",
+   "company": "Lockheed Martin Corporation",
+   "course_pdf": "freehomes/course-pdf-37.pdf"
+  },
+  "CCJ": {
+   "ticker": "CCJ",
+   "listing": "CCJ:XNYS",
+   "as_of_date": "2019-12-01",
+   "company": "Cameco Corporation",
+   "course_pdf": "freehomes/course-pdf-38.pdf"
+  },
+  "M8G": {
+   "ticker": "BCK.DE",
+   "listing": "BCK:XETR",
+   "as_of_date": "2018-06-09",
+   "company": "blockescence plc (Media and Games Invest plc from 2019-06-17, Verve Group SE from 2024-06-13)",
+   "course_pdf": "freehomes/course-pdf-41.pdf"
+  },
+  "SAX": {
+   "ticker": "SAX.DE",
+   "listing": "SAX:XETR",
+   "as_of_date": "2019-05-28",
+   "company": "Stroeer SE & Co. KGaA",
+   "course_pdf": "freehomes/course-pdf-39.pdf"
+  },
+  "OTLY": {
+   "ticker": "OTLY",
+   "listing": "OTLY:XNAS",
+   "as_of_date": "2021-08-21",
+   "company": "Oatly Group AB",
+   "course_pdf": "freehomes/course-pdf-36.pdf"
+  },
+  "ATEC": {
+   "ticker": "ATEC",
+   "listing": "ATEC:XNAS",
+   "as_of_date": "2021-10-20",
+   "company": "Alphatec Holdings, Inc.",
+   "course_pdf": "freehomes/course-pdf-40.pdf"
+  }
+ }
+}

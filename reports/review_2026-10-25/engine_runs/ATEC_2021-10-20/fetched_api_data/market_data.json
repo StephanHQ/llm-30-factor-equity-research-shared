@@ -1,0 +1,525 @@
+{
+  "ticker": "ATEC",
+  "company_name": "Alphatec Holdings, Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical Devices",
+  "website": "https://www.atecspine.com",
+  "sector_industry_provenance": "YAHOO_PROFILE_TODAY",
+  "current_price": 12.26,
+  "market_cap": 1226600762.8993988,
+  "market_cap_provenance": "SEC_EDGAR_XBRL",
+  "enterprise_value": 1216796762.8993988,
+  "enterprise_value_provenance": "SEC_EDGAR_XBRL",
+  "trailing_pe": null,
+  "forward_pe": null,
+  "forward_pe_provenance": "UNAVAILABLE",
+  "price_to_book": 5.74,
+  "price_to_sales": 8.47,
+  "price_to_sales_provenance": "SEC_EDGAR_XBRL",
+  "ev_to_ebitda": null,
+  "peg_ratio": null,
+  "dividend_yield": null,
+  "dividend_yield_provenance": "UNAVAILABLE",
+  "shares_outstanding": 100049000.0,
+  "shares_outstanding_provenance": "SEC_EDGAR_XBRL",
+  "historical_shares_outstanding": {},
+  "historical_dividends_per_share": {},
+  "beta": 1.166,
+  "beta_provenance": "OLS_VS_SPY_DAILY",
+  "fifty_two_week_high": 19.36,
+  "fifty_two_week_low": 8.27,
+  "short_percent_of_float": null,
+  "days_to_cover": null,
+  "borrow_fee_annual_pct": null,
+  "insider_buying_3m_usd": 119381.71,
+  "insider_selling_3m_usd": 142400.0,
+  "insider_activity_provenance": "SEC_EDGAR_FORM4",
+  "insider_register_fact": null,
+  "insider_register_provenance": "UNAVAILABLE",
+  "institutional_ownership_pct": null,
+  "sector_etf_ticker": "XHE",
+  "sector_etf_scope": "INDUSTRY",
+  "comparison_fund_basis": "XHE (SPDR(R) S&P(R) Health Care Equipment ETF): 19.7% of its net assets in 16 of the 49 companies Yahoo files under its industry, Medical Devices, that funds held, beside 1.29% in the company -- the largest share among the 33 exchange-traded funds holding the company in the N-PORTs filed in 2021 Q3 and 2021 Q4, to 2021-10-20 (its own filed 2021-08-23, holdings at 2021-06-30); the sector ETF XLV holds 10.7% in them; next: AGNG 18.5%, VHT 13.4%",
+  "comparison_fund_provenance": "SEC_NPORT_HOLDINGS",
+  "sector_etf_1y_return": 27.73,
+  "sector_etf_1y_return_provenance": "YAHOO_PRICE_HISTORY",
+  "spy_1y_return": 33.16,
+  "spy_1y_return_provenance": "YAHOO_PRICE_HISTORY",
+  "sector_gdp_beta": 0.0127,
+  "sector_gdp_beta_provenance": "REAL",
+  "sector_m2_beta": 0.1054,
+  "sector_m2_beta_provenance": "REAL",
+  "sector_cpi_beta": -0.8741,
+  "sector_cpi_beta_provenance": "REAL",
+  "sector_sentiment_beta": -0.1607,
+  "sector_sentiment_beta_provenance": "REAL",
+  "sector_10y_yield_beta": 5.2024,
+  "sector_10y_yield_beta_provenance": "REAL",
+  "sector_gdp_correlation": 0.0263,
+  "sector_gdp_correlation_provenance": "REAL",
+  "sector_m2_correlation": 0.1553,
+  "sector_m2_correlation_provenance": "REAL",
+  "sector_cpi_correlation": -0.1748,
+  "sector_cpi_correlation_provenance": "REAL",
+  "sector_sentiment_correlation": -0.143,
+  "sector_sentiment_correlation_provenance": "REAL",
+  "sector_10y_yield_correlation": 0.2027,
+  "sector_10y_yield_correlation_provenance": "REAL",
+  "peer_median_pe": 42.58,
+  "peer_median_pb": 4.83,
+  "peer_median_ev_ebitda": 41.55,
+  "peer_median_ps": 5.07,
+  "peer_median_pe_provenance": "SEC_EDGAR_XBRL",
+  "peer_median_pb_provenance": "SEC_EDGAR_XBRL",
+  "peer_median_ps_provenance": "SEC_EDGAR_XBRL",
+  "industry_ps_history": {
+    "2016": 3.51,
+    "2017": 4.1,
+    "2018": 4.18,
+    "2019": 4.74,
+    "2020": 5.07,
+    "2021": 5.43
+  },
+  "industry_ps_history_provenance": "SEC_EDGAR_XBRL",
+  "peer_median_ev_ebitda_provenance": "SEC_EDGAR_XBRL",
+  "peer_group_basis": "peers found at the date -- named as competitors in its 10-K filed 2021-03-05: MDT 42.6x, JNJ 24.6x, SYK 50.1x, ZBH 34.1x; the largest of its industry at the date (Medical Devices): ABT 34.7x, BSX 120.2x, EW 49.6x -- median of 7; named but not compared: NuVasive (not listed on a US exchange today); SeaSpine Holdings Corp (not listed on a US exchange today)",
+  "discovered_peer_listings": [
+    "MDT:XNYS",
+    "JNJ:XNYS",
+    "SYK:XNYS",
+    "ZBH:XNYS",
+    "ABT:XNYS",
+    "BSX:XNYS",
+    "EW:XNYS"
+  ],
+  "peer_rows": [
+    {
+      "ticker": "MDT",
+      "trailing_pe": 42.58,
+      "price_to_book": 3.18,
+      "price_to_sales": 5.85,
+      "ev_to_ebitda": 27.09
+    },
+    {
+      "ticker": "JNJ",
+      "trailing_pe": 24.63,
+      "price_to_book": null,
+      "price_to_sales": 5.02,
+      "ev_to_ebitda": null
+    },
+    {
+      "ticker": "SYK",
+      "trailing_pe": 50.14,
+      "price_to_book": null,
+      "price_to_sales": 4.31,
+      "ev_to_ebitda": 18.52
+    },
+    {
+      "ticker": "ZBH",
+      "trailing_pe": 34.12,
+      "price_to_book": 2.49,
+      "price_to_sales": 4.55,
+      "ev_to_ebitda": 41.55
+    },
+    {
+      "ticker": "ABT",
+      "trailing_pe": 34.74,
+      "price_to_book": 6.47,
+      "price_to_sales": 5.61,
+      "ev_to_ebitda": null
+    },
+    {
+      "ticker": "BSX",
+      "trailing_pe": 120.19,
+      "price_to_book": null,
+      "price_to_sales": 5.07,
+      "ev_to_ebitda": 51.19
+    },
+    {
+      "ticker": "EW",
+      "trailing_pe": 49.61,
+      "price_to_book": 14.03,
+      "price_to_sales": 12.98,
+      "ev_to_ebitda": 56.1
+    }
+  ],
+  "peer_rows_provenance": "SEC_EDGAR_XBRL (peers found at the date)",
+  "peer_operating_margins": [
+    {
+      "ticker": "ATEC",
+      "role": "company",
+      "fy_end": "2020-12-31",
+      "margin_pct": -40.63,
+      "reason": ""
+    },
+    {
+      "ticker": "MDT",
+      "role": "peer",
+      "fy_end": "2021-04-30",
+      "margin_pct": 14.89,
+      "reason": ""
+    },
+    {
+      "ticker": "JNJ",
+      "role": "peer",
+      "fy_end": "2014-12-28",
+      "margin_pct": null,
+      "reason": "its latest fiscal year filed by the date ends 2014-12-28, more than six months from the company's (2020-12-31)"
+    },
+    {
+      "ticker": "SYK",
+      "role": "peer",
+      "fy_end": "2020-12-31",
+      "margin_pct": 15.49,
+      "reason": ""
+    },
+    {
+      "ticker": "ZBH",
+      "role": "peer",
+      "fy_end": "2020-12-31",
+      "margin_pct": -1.25,
+      "reason": ""
+    },
+    {
+      "ticker": "ABT",
+      "role": "peer",
+      "fy_end": "2020-12-31",
+      "margin_pct": 15.48,
+      "reason": ""
+    },
+    {
+      "ticker": "BSX",
+      "role": "peer",
+      "fy_end": "2020-12-31",
+      "margin_pct": -0.81,
+      "reason": ""
+    },
+    {
+      "ticker": "EW",
+      "role": "peer",
+      "fy_end": "2020-12-31",
+      "margin_pct": 20.46,
+      "reason": ""
+    }
+  ],
+  "peer_operating_margins_provenance": "SEC_EDGAR_XBRL",
+  "historical_5y_median_pe": null,
+  "historical_5y_median_pb": 9.36,
+  "historical_5y_median_ps": 1.08,
+  "historical_5y_median_ev_ebitda": null,
+  "historical_5y_median_pb_provenance": "SEC_EDGAR_XBRL",
+  "historical_5y_median_ps_provenance": "SEC_EDGAR_XBRL",
+  "historical_5y_median_ev_ebitda_provenance": "UNAVAILABLE",
+  "options_implied_volatility": null,
+  "options_implied_volatility_provenance": "UNAVAILABLE",
+  "order_backlog_usd": null,
+  "order_backlog_provenance": "UNAVAILABLE",
+  "order_backlog_period_end": null,
+  "commodity_spot_price": null,
+  "commodity_incentive_price": null,
+  "commodity_cash_cost": null,
+  "commodity_name": null,
+  "commodity_cost_data_provenance": "UNAVAILABLE",
+  "commodity_spot_price_provenance": "UNAVAILABLE",
+  "listing_country": "US",
+  "listing_id": "ATEC:XNAS",
+  "mic": "XNAS",
+  "trading_currency": "USD",
+  "policy_momentum_fact": "POLITICS: the federal regulators its 10-K filed 2021-03-05 names most, read in Items 1 to 2 (business, risk factors and properties) | Food and Drug Administration (named 89 times) published 32 binding rules in 2020-10-20..2021-10-20 vs 53 in the prior 12 months (-39.6% rulemaking momentum) | Centers for Medicare & Medicaid Services (named 6 times) published 47 binding rules in 2020-10-20..2021-10-20 vs 31 in the prior 12 months (+51.6% rulemaking momentum) | most recent: \"Medicare Program; Hospital Inpatient Prospective Payment Systems for Acute Care Hospitals and the Long-Term Care Hospital Prospective Payment System and Policy Changes and Fiscal Y\" (2021-10-20) | most recent: \"New Animal Drugs; Approval of New Animal Drug Applications; Changes of Sponsorship\" (2021-10-20) | most recent: \"General and Plastic Surgery Devices; Reclassification of Certain Surgical Staplers\" (2021-10-08) || POLITICS (US political control, public record at this date): President Biden (D), Senate D (50-50, VP tiebreak), House D (117th Congress) -- unified government. Next federal election 2022-11-08 (midterm); next presidential election 2024-11-05. Which party holds which chamber is what decides the direction of spending and regulation for a policy-exposed industry; the election date is when that can change.",
+  "policy_momentum_provenance": "REAL_FEDERAL_REGISTER+POLITICAL_CONTROL",
+  "industry_fund_flow_fact": "XHE (SPDR(R) S&P(R) Health Care Equipment ETF): net flow -17.5M USD over the quarter to 2021-06-30 (-2.2% of its net assets at the quarter's end, 0.81bn; by month -5.9M, -5.9M, -5.6M); SEC Form N-PORT filed 2021-08-23, the latest public by the date. Rank 10 of 12 by the quarter's flow as a share of net assets, among this fund and the US sector ETFs, each on its own latest public quarter: XLB +25.4%, XLRE +16.3%, XLV +4.7%, XLP +3.9%, XLE +3.7%, XLC +1.3%, XLK -0.2%, XLF -0.6%, XLY -1.3%, XHE -2.2%, XLU -3.1%, XLI -8.2%",
+  "industry_fund_flow_pct": -2.16,
+  "industry_fund_flow_provenance": "SEC_NPORT",
+  "military_expenditure_fact": null,
+  "military_expenditure_provenance": "UNAVAILABLE",
+  "policy_rule_change_pct": -39.6,
+  "policy_agency_budget_yoy_pct": null,
+  "debt_to_gdp_pct": 124.509268439559,
+  "debt_to_gdp_provenance": "REAL",
+  "fx_rate_usd_local": null,
+  "fx_pair_symbol": null,
+  "historical_prices_5y": {},
+  "insider_transactions": [
+    {
+      "filing_date": "2021-08-27",
+      "insider_name": "Pritzker Jennifer N.",
+      "relation": "10_PERCENT_OWNER",
+      "transaction_type": "BUY",
+      "shares_count": 1000.0,
+      "price_per_share": 13.26,
+      "total_value_usd": 13260.0
+    },
+    {
+      "filing_date": "2021-08-27",
+      "insider_name": "Pritzker Jennifer N.",
+      "relation": "10_PERCENT_OWNER",
+      "transaction_type": "BUY",
+      "shares_count": 1000.0,
+      "price_per_share": 13.26,
+      "total_value_usd": 13260.0
+    },
+    {
+      "filing_date": "2021-08-13",
+      "insider_name": "Pritzker Jennifer N.",
+      "relation": "10_PERCENT_OWNER",
+      "transaction_type": "BUY",
+      "shares_count": 1077.0,
+      "price_per_share": 12.99,
+      "total_value_usd": 13990.23
+    },
+    {
+      "filing_date": "2021-08-17",
+      "insider_name": "Pritzker Jennifer N.",
+      "relation": "10_PERCENT_OWNER",
+      "transaction_type": "BUY",
+      "shares_count": 554.0,
+      "price_per_share": 12.62,
+      "total_value_usd": 6991.48
+    },
+    {
+      "filing_date": "2021-08-09",
+      "insider_name": "Pritzker Jennifer N.",
+      "relation": "10_PERCENT_OWNER",
+      "transaction_type": "BUY",
+      "shares_count": 1000.0,
+      "price_per_share": 14.68,
+      "total_value_usd": 14680.0
+    },
+    {
+      "filing_date": "2021-08-09",
+      "insider_name": "Pritzker Jennifer N.",
+      "relation": "10_PERCENT_OWNER",
+      "transaction_type": "BUY",
+      "shares_count": 3000.0,
+      "price_per_share": 14.69,
+      "total_value_usd": 44070.0
+    },
+    {
+      "filing_date": "2021-08-11",
+      "insider_name": "Pritzker Jennifer N.",
+      "relation": "10_PERCENT_OWNER",
+      "transaction_type": "BUY",
+      "shares_count": 1000.0,
+      "price_per_share": 13.13,
+      "total_value_usd": 13130.0
+    },
+    {
+      "filing_date": "2021-08-03",
+      "insider_name": "Lish Scott",
+      "relation": "SVP, Development",
+      "transaction_type": "SELL",
+      "shares_count": 10000.0,
+      "price_per_share": 14.24,
+      "total_value_usd": 142400.0
+    },
+    {
+      "filing_date": "2021-07-12",
+      "insider_name": "Lish Scott",
+      "relation": "SVP, Development",
+      "transaction_type": "SELL",
+      "shares_count": 11965.0,
+      "price_per_share": 16.46,
+      "total_value_usd": 196943.9
+    },
+    {
+      "filing_date": "2021-06-16",
+      "insider_name": "Sponsel David",
+      "relation": "EVP, Sales",
+      "transaction_type": "SELL",
+      "shares_count": 10000.0,
+      "price_per_share": 14.78,
+      "total_value_usd": 147800.0
+    },
+    {
+      "filing_date": "2021-05-10",
+      "insider_name": "Pritzker Jennifer N.",
+      "relation": "10_PERCENT_OWNER",
+      "transaction_type": "BUY",
+      "shares_count": 4000.0,
+      "price_per_share": 14.38,
+      "total_value_usd": 57520.0
+    },
+    {
+      "filing_date": "2021-05-10",
+      "insider_name": "Pritzker Jennifer N.",
+      "relation": "10_PERCENT_OWNER",
+      "transaction_type": "BUY",
+      "shares_count": 1000.0,
+      "price_per_share": 14.5,
+      "total_value_usd": 14500.0
+    },
+    {
+      "filing_date": "2021-05-10",
+      "insider_name": "Pritzker Jennifer N.",
+      "relation": "10_PERCENT_OWNER",
+      "transaction_type": "BUY",
+      "shares_count": 1000.0,
+      "price_per_share": 14.5,
+      "total_value_usd": 14500.0
+    },
+    {
+      "filing_date": "2021-05-10",
+      "insider_name": "Pritzker Jennifer N.",
+      "relation": "10_PERCENT_OWNER",
+      "transaction_type": "BUY",
+      "shares_count": 1000.0,
+      "price_per_share": 14.5,
+      "total_value_usd": 14500.0
+    },
+    {
+      "filing_date": "2021-05-10",
+      "insider_name": "Pelizzon David R",
+      "relation": "DIRECTOR",
+      "transaction_type": "BUY",
+      "shares_count": 120000.0,
+      "price_per_share": 15.25,
+      "total_value_usd": 1830000.0
+    },
+    {
+      "filing_date": "2021-05-03",
+      "insider_name": "Sponsel David",
+      "relation": "EVP, Sales",
+      "transaction_type": "SELL",
+      "shares_count": 30000.0,
+      "price_per_share": 15.97,
+      "total_value_usd": 479100.0
+    },
+    {
+      "filing_date": "2021-04-26",
+      "insider_name": "Sponsel David",
+      "relation": "EVP, Sales",
+      "transaction_type": "SELL",
+      "shares_count": 14572.0,
+      "price_per_share": 16.63,
+      "total_value_usd": 242332.36
+    },
+    {
+      "filing_date": "2021-04-08",
+      "insider_name": "Hunsaker Craig E",
+      "relation": "EVP, People/Culture & GC",
+      "transaction_type": "SELL",
+      "shares_count": 25000.0,
+      "price_per_share": 16.23,
+      "total_value_usd": 405750.0
+    },
+    {
+      "filing_date": "2021-04-09",
+      "insider_name": "Hunsaker Craig E",
+      "relation": "EVP, People/Culture & GC",
+      "transaction_type": "SELL",
+      "shares_count": 5840.0,
+      "price_per_share": 18.0,
+      "total_value_usd": 105120.0
+    },
+    {
+      "filing_date": "2021-03-10",
+      "insider_name": "Pritzker Jennifer N.",
+      "relation": "10_PERCENT_OWNER",
+      "transaction_type": "BUY",
+      "shares_count": 1000.0,
+      "price_per_share": 16.4,
+      "total_value_usd": 16400.0
+    },
+    {
+      "filing_date": "2021-03-10",
+      "insider_name": "Pritzker Jennifer N.",
+      "relation": "10_PERCENT_OWNER",
+      "transaction_type": "BUY",
+      "shares_count": 1000.0,
+      "price_per_share": 16.42,
+      "total_value_usd": 16420.0
+    },
+    {
+      "filing_date": "2021-03-10",
+      "insider_name": "Pritzker Jennifer N.",
+      "relation": "10_PERCENT_OWNER",
+      "transaction_type": "BUY",
+      "shares_count": 1000.0,
+      "price_per_share": 16.31,
+      "total_value_usd": 16310.0
+    },
+    {
+      "filing_date": "2021-03-09",
+      "insider_name": "TULLIS JAMES L L",
+      "relation": "DIRECTOR",
+      "transaction_type": "SELL",
+      "shares_count": 22500.0,
+      "price_per_share": 16.24,
+      "total_value_usd": 365400.0
+    },
+    {
+      "filing_date": "2021-03-09",
+      "insider_name": "Black Jeffrey G.",
+      "relation": "EVP & CFO",
+      "transaction_type": "SELL",
+      "shares_count": 7000.0,
+      "price_per_share": 16.69,
+      "total_value_usd": 116830.0
+    },
+    {
+      "filing_date": "2021-03-08",
+      "insider_name": "Pelizzon David R",
+      "relation": "DIRECTOR",
+      "transaction_type": "BUY",
+      "shares_count": 4003.0,
+      "price_per_share": 15.5,
+      "total_value_usd": 62046.5
+    },
+    {
+      "filing_date": "2021-03-08",
+      "insider_name": "Pelizzon David R",
+      "relation": "DIRECTOR",
+      "transaction_type": "BUY",
+      "shares_count": 695.0,
+      "price_per_share": 15.93,
+      "total_value_usd": 11071.35
+    },
+    {
+      "filing_date": "2021-03-01",
+      "insider_name": "Pelizzon David R",
+      "relation": "DIRECTOR",
+      "transaction_type": "BUY",
+      "shares_count": 8100810.0,
+      "price_per_share": 11.11,
+      "total_value_usd": 89999999.1
+    },
+    {
+      "filing_date": "2021-02-23",
+      "insider_name": "TULLIS JAMES L L",
+      "relation": "DIRECTOR",
+      "transaction_type": "SELL",
+      "shares_count": 3887.0,
+      "price_per_share": 16.51,
+      "total_value_usd": 64174.37
+    },
+    {
+      "filing_date": "2021-02-23",
+      "insider_name": "TULLIS JAMES L L",
+      "relation": "DIRECTOR",
+      "transaction_type": "SELL",
+      "shares_count": 67906.0,
+      "price_per_share": 16.51,
+      "total_value_usd": 1121128.06
+    },
+    {
+      "filing_date": "2021-02-23",
+      "insider_name": "TULLIS JAMES L L",
+      "relation": "DIRECTOR",
+      "transaction_type": "SELL",
+      "shares_count": 93483.0,
+      "price_per_share": 16.51,
+      "total_value_usd": 1543404.33
+    },
+    {
+      "filing_date": "2021-02-16",
+      "insider_name": "Black Jeffrey G.",
+      "relation": "EVP & CFO",
+      "transaction_type": "SELL",
+      "shares_count": 25000.0,
+      "price_per_share": 16.28,
+      "total_value_usd": 407000.0
+    }
+  ],
+  "market_data_provenance": "YAHOO_PRICE_HISTORY",
+  "valuation_history_provenance": "UNAVAILABLE"
+}

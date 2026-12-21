@@ -1,0 +1,12 @@
+{
+  "as_of_date": "2021-09-17",
+  "regime": "EXPANSION",
+  "regime_rationale": "No crisis/recession/stagflation/boom trigger on a complete read (VIX=20.81, OECD peak-to-trough turning-point indicator (past the cycle peak and declining -- NOT a dated contraction) (FRED DEUREC) not active, CPI YoY=3.87, CAPE=37.97)",
+  "cape_provenance": "REAL",
+  "degraded_to_static_default_fields": [
+    "m2_money_supply_yoy",
+    "recession_probability",
+    "business_inventory_yoy",
+    "defense_spending_yoy"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "as_of_date": "2021-06-30",
+  "regime": "STAGFLATION",
+  "regime_rationale": "Elevated CPI YoY (+4.9%) without a crisis-level VIX spike; real-time recession probability 0.9% for 2021-04 as published (Chauvet-Piger, FRED RECPROUSM156N); as published on the analysis date, NBER had dated this contraction from 2020-03 and had not dated its end -- it names turning points months after them, so this says no trough had been dated yet, not by itself that output was still falling",
+  "cape_provenance": "REAL",
+  "degraded_to_static_default_fields": [
+    "carbon_price_yoy_pct"
+  ]
+}

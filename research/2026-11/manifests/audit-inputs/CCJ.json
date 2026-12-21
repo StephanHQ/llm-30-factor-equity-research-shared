@@ -1,0 +1,1462 @@
+{
+  "schema_version": 2,
+  "run_id": "3b25cfdc06794c5f8514c06b714a1f31",
+  "started_at": "2026-11-13T18:21:39Z",
+  "finished_at": "2026-11-13T20:12:17Z",
+  "duration_seconds": 6638.4,
+  "listing": "CCJ:XNYS",
+  "price_symbol": "CCJ",
+  "analysis_date": "2019-12-01",
+  "as_of_date": "2019-12-01",
+  "anonymize": true,
+  "git_commit": "bc43b93a295d9f6a9792ac8e68af4d9a748ca588",
+  "git_branch": "HEAD",
+  "git_dirty": false,
+  "python_version": "3.14.6",
+  "platform": "macOS-26.4.1-arm64-arm-64bit-Mach-O",
+  "lock_sha256": "9c692a1b3b5c03c5a3b86035a1617bd09888d4bd60e53801c600fffd458e9835",
+  "lock_mismatches": [],
+  "cli_version": "2.1.296 (Claude Code)",
+  "configured_models": {
+    "model": "opus",
+    "effort": "xhigh"
+  },
+  "llm_calls": {
+    "llm_available": true,
+    "calls_attempted": 54,
+    "calls_succeeded": 54,
+    "calls_failed": 0,
+    "cache_hits": 26,
+    "estimated_cost_usd": 46.6624,
+    "cost_unreported_calls": 0,
+    "cache_read_tokens": 46611514,
+    "cache_write_tokens": 3013652,
+    "warned": []
+  },
+  "steps": [
+    {
+      "step_id": "Step1Archetype",
+      "tier": "default",
+      "prompt_sha256": "0ac32243ddcf87da08633612d7fc6a5d35c71d9c162da913dc193790728ef963",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Step1_5Discovery",
+      "tier": "default",
+      "prompt_sha256": "da99839478caa1288b1a88dc7debd05dbaeeda1b65563a0a84cab8a56bc2ed9e",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 1",
+      "tier": "cheap",
+      "prompt_sha256": "69e3f65881fc9c4ac66400b292e5d8311c6b289948caf840b120b0c7f49da84b",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 1 check",
+      "tier": "cheap",
+      "prompt_sha256": "be7b44c7d23238eee702ff2b96ce65a09e9ccf7f6de1f5bb52ac61ba4e9c8565",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 1 redo",
+      "tier": "cheap",
+      "prompt_sha256": "03c9287dddb188127822a441eff76a45bb8e1b03cbe7a253aaca2f575c7e13df",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 1 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "19110840a21f7709ae7c69f42c0f7b0591b5cd141e6114c19d9bf560da2dcc15",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 2",
+      "tier": "cheap",
+      "prompt_sha256": "76c0f0b0a0a054d1b8d9f88e156c1dbcdf7df9e741746123a615f17ded0f83ce",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 2 check",
+      "tier": "cheap",
+      "prompt_sha256": "10b9b69930fe11d459fee6457433c1f045a4073a7bcbd2773d593e3151ad9c2d",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 2 redo",
+      "tier": "cheap",
+      "prompt_sha256": "5d518f4e88c724cd15d5c1dee8f30bedc45f0b091cbb4dfdca51dc978d95cf05",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 2 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "1a2c81cab8529c6b675115528f8cc6e4e275df818329f132fe84cdb5554c2aae",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 3",
+      "tier": "cheap",
+      "prompt_sha256": "3f101bbc0da6ec3461c7e05d88e58ad4c4f5ffbef86bef9e16bbadf3dccb8b7c",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 3 check",
+      "tier": "cheap",
+      "prompt_sha256": "0e6c8ba10664ff9948d13f8068a0edca8f620ba71db7ae7c9d689f95bed1b71d",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 3 redo",
+      "tier": "cheap",
+      "prompt_sha256": "474ef43df95605605060727e92adff3ea7d35286edfce9dd8b2fb76ae0c56bab",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 3 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "40ce92873a1cfa696186ae2fde6d2e0e6e96c07c37510272baeff4b5489a5231",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 4",
+      "tier": "cheap",
+      "prompt_sha256": "c16b55fda5e11d1dab97dddd0d31539070fc63ede3e237cbaed675db580dee2f",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 4 check",
+      "tier": "cheap",
+      "prompt_sha256": "f17632117c7e3b21bb085de527e8804e37eb0e2c2277f04a02a39dcd55784b31",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 4 redo",
+      "tier": "cheap",
+      "prompt_sha256": "626119b51c5a5f820eedd3186924f0d45ac54faf973a90d128facb8f716e0b9f",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 4 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "3242906a7e6cb3125d1652213aa1b72aab311b39003b77a81cfc74e70ede984f",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 5",
+      "tier": "cheap",
+      "prompt_sha256": "d191b548be7c3189beeba7d191f92cee6492fad808af028e4b632724e850accf",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 5 check",
+      "tier": "cheap",
+      "prompt_sha256": "803026ebf4cb974162bca3e1a15dca7d41d747a48989f0498537de5ea2823424",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 6",
+      "tier": "default",
+      "prompt_sha256": "c2f5aa1319ecf77ed24b549bc7a9dbb6eca547f23184069a63a71448a971fb61",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 6 check",
+      "tier": "default",
+      "prompt_sha256": "5e1de4aad51d0d14549a416b8bc06903b809986aeedc5dd9c36747c7fd43bd5c",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 6 redo",
+      "tier": "default",
+      "prompt_sha256": "d893521d3b7d04221e63dab39c8760d11afa3fe4df32a5852b5d9b0002b51f12",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 6 recheck",
+      "tier": "default",
+      "prompt_sha256": "a83116d9153926198bc0546de02862c0599b865df98cce0ac1c472aedcbb9e1f",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 7",
+      "tier": "default",
+      "prompt_sha256": "b85cc714e4c30048f77262b8573cec063683e3dd8f568f1585c571b1e5ac40cf",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 7 check",
+      "tier": "default",
+      "prompt_sha256": "dcfd6ca825072fc547ea38b7f03283c1869d9b26175e4ce46ad3810f52ba43d8",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 7 redo",
+      "tier": "default",
+      "prompt_sha256": "e1f9152da61fe88e5a48db976414df8e58a24b377852903b96d4740a65be2245",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 7 recheck",
+      "tier": "default",
+      "prompt_sha256": "edf7c7da2573afe30bf72d723a14a6d44b007ca37f91276347df48e5220e9038",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 8",
+      "tier": "cheap",
+      "prompt_sha256": "670715af3031987dfe3b79e5405033179eea96ec7ab9de335117019464387177",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 8 check",
+      "tier": "cheap",
+      "prompt_sha256": "2e337173b357e25eac8b6c9aa3ae547faf1a31fc7f8087938f7fb892b1c649c2",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 8 redo",
+      "tier": "cheap",
+      "prompt_sha256": "8cf37915c486162a61ae5992618aaaecf10b464b4837e48d096eddf402a62e0f",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 8 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "0f5e1771b6c2b5aee1c328241b224e23d2aad68666647f2d18ba0f6db5fe75c0",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 9",
+      "tier": "cheap",
+      "prompt_sha256": "8b2480d939c424353b3860c1c07b13c40428140254d218496af7fca3747a561b",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 9 check",
+      "tier": "cheap",
+      "prompt_sha256": "9c9d5947493e24b5e2adfe6b2389167173e74aa5fd9026797a0fe55533eee7dc",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 9 redo",
+      "tier": "cheap",
+      "prompt_sha256": "4d512ce844d99f1ee360ab881a5b448f5edee6ef0f4d9e57ffcb6a804573f09f",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 9 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "54c4f292e738981c760ecf84f7788c549b663d457cc232ac12e43990cf1f221b",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 10",
+      "tier": "cheap",
+      "prompt_sha256": "8259d73895d51dc62a7f90492548aa79594c097b5ffd3d945c955a7d910656ff",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 10 check",
+      "tier": "cheap",
+      "prompt_sha256": "d1282a5fbce01c138640134a6e136d4fe388664fcdc8e3f03b790f73e6e5785c",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 10 redo",
+      "tier": "cheap",
+      "prompt_sha256": "f5d18052d713cdf646597cb37fb3b8c3b0f7d100d06b3809a18b6411f76f9794",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 10 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "26b0a9fc3258602d6fe7e1c22fecdd89d63d01b2d6451cb1d46e16c2b35b2da8",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 11",
+      "tier": "cheap",
+      "prompt_sha256": "dfe404f3f42f8d6e797666f4ecfa144f5aea6999fb6bea66eccff1ef6f57d159",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 11 check",
+      "tier": "cheap",
+      "prompt_sha256": "e01a3b8931cca184f9fcc77c2dfc9a864e3ec0816dbef520e9f58ea3d6e3ac90",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 11 redo",
+      "tier": "cheap",
+      "prompt_sha256": "a04b57d841d7bf2ef64be173ec419079ee8fc6216566ef7baa7f7b2512981e7e",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 11 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "30ea50be0143e63e1227f05fdc54cc7a1c2ecd1c8d3acb707b65a477a8724cc3",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 12",
+      "tier": "cheap",
+      "prompt_sha256": "dabb8325f4d8ece615d5fcc99b92c02101e616cc1e2e020faf9088243075bf57",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 12 check",
+      "tier": "cheap",
+      "prompt_sha256": "5d2ff81ac34443bd4a28ef328b72826253ccf8881d17397d31e4e2a00e331740",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 12 redo",
+      "tier": "cheap",
+      "prompt_sha256": "73f01418eadb8e624e28d84dc084e59adc4ab32bbcd2e9c57f797964de20e6a2",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 12 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "0b677dba97ec15207f205a1fbf73be1f278ea2d0d3d65811adeea9d731e389f6",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 13",
+      "tier": "deep",
+      "prompt_sha256": "2cba492ba63dcb5c0fe9467db3a701dee884cea3c67be8dcc21b53cf6e66f0d6",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 13 check",
+      "tier": "deep",
+      "prompt_sha256": "f3b7f74380b5e313e36644a866c24db5b79b1f51841b32385632f0df133d9f3e",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 13 redo",
+      "tier": "deep",
+      "prompt_sha256": "d7da448d69743d6fc8d1e83f332e1521b8de76cb410720288ccf9da2203be8ff",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 13 recheck",
+      "tier": "deep",
+      "prompt_sha256": "d11d039b93fcded609b4e3603591d343dcd0b2eb38fd4b501f23a79fc1676d9e",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 14",
+      "tier": "cheap",
+      "prompt_sha256": "8af214f326f3d3e9c1246e5409ccdffe8f2b049b2e60e6e232f7321e61f76210",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 14 check",
+      "tier": "cheap",
+      "prompt_sha256": "5dc34d228d233ccb461d686b6973f0016e0ab390a1580c57b951a36f08252110",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 14 redo",
+      "tier": "cheap",
+      "prompt_sha256": "ce6a8c4741659f3f9b8510709dee614d9d8cfe1752e6bdeebb44afec5dc71778",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 14 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "320cfd25c51750e27b60d72075a23ea87e32b7718616bdfeddd6a4e84350cb0a",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 15",
+      "tier": "cheap",
+      "prompt_sha256": "a5ab50eea23b5d95382d98f5aa42c5afe3645f1b1d279796b0b935ac116ea886",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 15 check",
+      "tier": "cheap",
+      "prompt_sha256": "90ad0f015bd3991930d16526f658c831c03a15c08bcfbd800ee770c597f4c979",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 15 redo",
+      "tier": "cheap",
+      "prompt_sha256": "c910fa8de887e1ba99098b9b370a0497090cb26cc93869237886efe5f248a651",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 15 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "6e0b5842971654234d969d50712aab800510c2b17dd320f3d332465b9794a9ef",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 16",
+      "tier": "default",
+      "prompt_sha256": "a526cbca898fbf668f5a9bd776a5d0fa5c26ab040670f6ef69795e0f4eec9801",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 16 check",
+      "tier": "default",
+      "prompt_sha256": "094418b15fc8b30e13ed312b1929ce8fbc5dcde825bae6f9071c8abc61fd0f2c",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 16 redo",
+      "tier": "default",
+      "prompt_sha256": "68163adf99ad1ce74d75544ad455993a28ac20c378d26d44aacc5b41d296cd95",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 16 recheck",
+      "tier": "default",
+      "prompt_sha256": "262383bf8d75f011a104f0f2b808815c2af29ea1293e99e580eb93cf20d3d68d",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 17",
+      "tier": "default",
+      "prompt_sha256": "f36166e5efaf9814a1c9e33f1256c5f93ede513aa7f8dbed7529188444748d05",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 17 check",
+      "tier": "default",
+      "prompt_sha256": "e6fd3ebeef01fe4ec2fd692ac82f437245c0c8d684cc3e965561b443961d5832",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 17 redo",
+      "tier": "default",
+      "prompt_sha256": "6c901988abf5cb67b258e2fd81d979a825f2ea177f7c693ff22fc76d066ef5a4",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 17 recheck",
+      "tier": "default",
+      "prompt_sha256": "714da85b8d47534be04bacf86c170191c28abc21baa03cf2c7a780325248f296",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 18",
+      "tier": "cheap",
+      "prompt_sha256": "6c664ddd51ccfd9a532964576e92f65f72a0e1dfd64cb43e8238670d97ea8206",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 18 check",
+      "tier": "cheap",
+      "prompt_sha256": "bd8fdabe28fdde6b3defbfe0a8fe6fa1fef595cbbd746c295daa39dae869fd56",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 19",
+      "tier": "cheap",
+      "prompt_sha256": "b402a50640845de15bb0cb89f1c438516551187696ed676e050c0dadb7ed4a6b",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 19 check",
+      "tier": "cheap",
+      "prompt_sha256": "d3348e44306e56fd4d5cbd3ba30123ea82395f8aaf2ab0f1dba5639fe1d36715",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 19 redo",
+      "tier": "cheap",
+      "prompt_sha256": "362d1705cccdf536f7b0333f1aedde0df5907c55e0052db6e7c197125693dfc1",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 19 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "183a5793945c4d3d2bdcfe9c7cd3280cd4718abac98cc72f9acaa38205a8dfb8",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 20",
+      "tier": "cheap",
+      "prompt_sha256": "d4ea80534f3231550f2c25021b4b02f6d395b609313529b9b38e761beb98d65c",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 20 check",
+      "tier": "cheap",
+      "prompt_sha256": "97bf13ee9aeb3fab290cff8ffd158d2f9c773cf870d24d1399df43ccbbaced22",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 20 redo",
+      "tier": "cheap",
+      "prompt_sha256": "368e9c6cd8b9e69e17e864c0c1ab92ffdd3b30765fba08088bedc1dd51fac714",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 20 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "2ad7386d521326d9e335de92bd688ed9b944f7171f7352b160381d94565c77f7",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Forensic",
+      "tier": "default",
+      "prompt_sha256": "cf2595bcd6ceaa32c18f869209deeae82d2d2925df5d620c5907655be1485be4",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Chapter2",
+      "tier": "cheap",
+      "prompt_sha256": "d511e263bd851b722dd461aeca4da87b384f368529d5376f7adfe88e099d40c2",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    }
+  ],
+  "input_provenance": {
+    "market": {
+      "beta_provenance": "OLS_VS_SPY_DAILY",
+      "commodity_cost_data_provenance": "UNAVAILABLE",
+      "commodity_spot_price_provenance": "FRED_REAL",
+      "comparison_fund_provenance": "SEC_NPORT_HOLDINGS",
+      "debt_to_gdp_provenance": "REAL",
+      "dividend_yield_provenance": "UNAVAILABLE",
+      "enterprise_value_provenance": "SEC_EDGAR_XBRL",
+      "forward_pe_provenance": "TRAILING_PROXY_NOT_FORWARD_CONSENSUS",
+      "historical_5y_median_ev_ebitda_provenance": "UNAVAILABLE",
+      "historical_5y_median_pb_provenance": "SEC_EDGAR_XBRL",
+      "historical_5y_median_ps_provenance": "UNAVAILABLE",
+      "industry_fund_flow_provenance": "SEC_NPORT",
+      "industry_ps_history_provenance": "SEC_EDGAR_XBRL",
+      "insider_activity_provenance": "UNAVAILABLE",
+      "insider_register_provenance": "UNAVAILABLE",
+      "market_cap_provenance": "SEC_EDGAR_XBRL",
+      "market_data_provenance": "YAHOO_PRICE_HISTORY",
+      "military_expenditure_provenance": "UNAVAILABLE",
+      "options_implied_volatility_provenance": "UNAVAILABLE",
+      "order_backlog_provenance": "UNAVAILABLE",
+      "peer_median_ev_ebitda_provenance": "UNAVAILABLE",
+      "peer_median_pb_provenance": "SEC_EDGAR_XBRL",
+      "peer_median_pe_provenance": "UNAVAILABLE",
+      "peer_median_ps_provenance": "SEC_EDGAR_XBRL",
+      "peer_operating_margins_provenance": "SEC_EDGAR_XBRL",
+      "peer_rows_provenance": "SEC_EDGAR_XBRL (peers found at the date)",
+      "policy_momentum_provenance": "REAL_FEDERAL_REGISTER+POLITICAL_CONTROL",
+      "price_to_sales_provenance": "SEC_EDGAR_XBRL",
+      "sector_10y_yield_beta_provenance": "REAL",
+      "sector_10y_yield_correlation_provenance": "REAL",
+      "sector_cpi_beta_provenance": "REAL",
+      "sector_cpi_correlation_provenance": "REAL",
+      "sector_etf_1y_return_provenance": "YAHOO_PRICE_HISTORY",
+      "sector_etf_market_beta_provenance": "OLS_VS_SPY_WEEKLY",
+      "sector_gdp_beta_provenance": "REAL",
+      "sector_gdp_correlation_provenance": "REAL",
+      "sector_industry_provenance": "YAHOO_PROFILE_TODAY",
+      "sector_m2_beta_provenance": "REAL",
+      "sector_m2_correlation_provenance": "REAL",
+      "sector_sentiment_beta_provenance": "REAL",
+      "sector_sentiment_correlation_provenance": "REAL",
+      "shares_outstanding_provenance": "SEC_EDGAR_XBRL",
+      "spy_1y_return_provenance": "YAHOO_PRICE_HISTORY",
+      "valuation_history_provenance": "SEC_EDGAR_XBRL"
+    },
+    "financials": {
+      "amortization_of_intangibles_provenance": "UNAVAILABLE",
+      "beneish_m_score_provenance": "REAL_8_VARIABLE",
+      "cash_and_equivalents_provenance": "SEC_EDGAR_XBRL",
+      "cash_to_debt_ratio_provenance": "SEC_EDGAR_XBRL",
+      "cfroi_pct_provenance": "SEC_EDGAR_XBRL",
+      "currency_conversion_provenance": "FRED_H10_DAILY",
+      "current_ratio_provenance": "SEC_EDGAR_XBRL",
+      "debt_to_equity_ratio_provenance": "SEC_EDGAR_XBRL",
+      "equity_method_investments_provenance": "UNAVAILABLE",
+      "forward_eps_growth_3yr_provenance": "UNAVAILABLE",
+      "fundamentals_data_provenance": "SEC_EDGAR_XBRL",
+      "gross_profit_provenance": "SEC_EDGAR_XBRL",
+      "historical_fcf_margin_series_provenance": "SEC_EDGAR_XBRL",
+      "historical_gross_margin_series_provenance": "SEC_EDGAR_XBRL",
+      "historical_total_debt_series_provenance": "SEC_EDGAR_XBRL",
+      "insider_activity_provenance": "UNAVAILABLE",
+      "interest_expense_provenance": "SEC_EDGAR_XBRL",
+      "net_fixed_assets_provenance": "SEC_EDGAR_XBRL",
+      "noncontrolling_interest_provenance": "SEC_EDGAR_XBRL",
+      "noncurrent_marketable_securities_provenance": "UNAVAILABLE",
+      "operating_working_capital_provenance": "SEC_EDGAR_XBRL",
+      "preferred_stock_provenance": "UNAVAILABLE",
+      "qualitative_ip_data_provenance": "UNAVAILABLE",
+      "real_estate_investment_property_net_provenance": "UNAVAILABLE",
+      "research_and_development_provenance": "SEC_EDGAR_XBRL",
+      "revenue_growth_yoy_pct_provenance": "SEC_EDGAR_XBRL",
+      "roic_pct_provenance": "SEC_EDGAR_XBRL",
+      "segment_operating_profit_provenance": "UNAVAILABLE",
+      "short_term_investments_provenance": "SEC_EDGAR_XBRL",
+      "total_debt_provenance": "SEC_EDGAR_XBRL",
+      "total_dividends_paid_provenance": "SEC_EDGAR_XBRL",
+      "total_liabilities_provenance": "SEC_EDGAR_XBRL",
+      "wacc_pct_provenance": "CAPM_MARKET_WEIGHTS"
+    },
+    "macro": {
+      "buffett_ratio_provenance": "REAL",
+      "buffett_ratio_zscore_provenance": "REAL",
+      "business_inventory_provenance": "REAL",
+      "carbon_price_provenance": "UNAVAILABLE",
+      "central_bank_projections_provenance": "REAL",
+      "commodity_index_yoy_provenance": "REAL",
+      "consumer_sentiment_provenance": "REAL",
+      "corporate_profit_provenance": "REAL",
+      "cpi_inflation_rate_provenance": "REAL",
+      "credit_cycle_provenance": "REAL",
+      "defense_spending_provenance": "REAL",
+      "eci_yoy_provenance": "REAL",
+      "elderly_population_growth_provenance": "REAL",
+      "fed_funds_change_yoy_provenance": "REAL",
+      "fed_funds_rate_provenance": "REAL",
+      "fed_funds_zscore_provenance": "REAL",
+      "fiscal_deficit_provenance": "REAL",
+      "gdp_growth_rate_provenance": "REAL",
+      "gov_expenditure_provenance": "REAL",
+      "government_finance_provenance": "REAL",
+      "green_subsidy_proxy_provenance": "REAL",
+      "internet_penetration_provenance": "REAL",
+      "leading_indicators_provenance": "REAL",
+      "m2_money_supply_yoy_provenance": "REAL",
+      "market_drawdown_history_provenance": "REAL",
+      "population_growth_provenance": "REAL",
+      "q_ratio_provenance": "REAL",
+      "q_ratio_zscore_provenance": "REAL",
+      "recession_probability_provenance": "REAL",
+      "regime_provenance": "REAL",
+      "shiller_cape_pe_provenance": "REAL",
+      "shiller_cape_zscore_provenance": "REAL",
+      "sp500_dividend_yield_zscore_provenance": "REAL",
+      "sp500_pe_ratio_provenance": "REAL",
+      "vix_index_provenance": "REAL",
+      "yield_spread_10y_2y_provenance": "REAL"
+    }
+  },
+  "documents": [
+    {
+      "form": "40-F",
+      "filed": "2019-03-29",
+      "accession": "0001193125-19-092356",
+      "document": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519092356/",
+      "chars": 847393,
+      "sha256": "cdb10170360f64ae981e506c820bf44f798cabce0e05f6470f53c5da22b3e885"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-01-22",
+      "accession": "0001193125-19-013618",
+      "document": "6-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519013618/d650075d6k.htm",
+      "chars": 1308,
+      "sha256": "083da55f72ca5c943c94462c149fce4abbb472577e272314ca7724d2796a5700"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-01-22",
+      "accession": "0001193125-19-013618",
+      "document": "EX-1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519013618/d650075dex1.htm",
+      "chars": 47128,
+      "sha256": "e75ed0a0cafcfc9c3e0912e585f74414600128920c595c17e42f3e6da0d73e26"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-02-11",
+      "accession": "0001193125-19-033243",
+      "document": "6-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519033243/d682996d6k.htm",
+      "chars": 1554,
+      "sha256": "7dbe94ded6a86aaf0bd80be18340126bb3b1614d720f13c44362b07dc21418f6"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-02-11",
+      "accession": "0001193125-19-033243",
+      "document": "EX-1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519033243/d682996dex1.htm",
+      "chars": 16942,
+      "sha256": "353fb486e3f1f5e02e077d94f2080485768b4b1353724de9c5aaade108b08225"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-02-11",
+      "accession": "0001193125-19-033243",
+      "document": "EX-2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519033243/d682996dex2.htm",
+      "chars": 170041,
+      "sha256": "d8300733b13b29d0e92c5f09add1c08061759d4c61af9f46fc38a20ed1575db1"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-02-11",
+      "accession": "0001193125-19-033243",
+      "document": "EX-3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519033243/d682996dex3.htm",
+      "chars": 230887,
+      "sha256": "22a49b5b17db3e072830da9e4229d879ad7fba4a44443d2c1643935cfef7b1e9"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-03-04",
+      "accession": "0001193125-19-061883",
+      "document": "6-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519061883/d717502d6k.htm",
+      "chars": 1321,
+      "sha256": "d2b38612c2ce2508e9d56e930c72ec4cb3ee870f45c3c74b92ffbfcd14660348"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-03-04",
+      "accession": "0001193125-19-061883",
+      "document": "EX-1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519061883/d717502dex1.htm",
+      "chars": 5314,
+      "sha256": "6379a3dc30616250825a20b403341c68a3d9995c2e9e5285b32600df32f84fe2"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-04-01",
+      "accession": "0001193125-19-094143",
+      "document": "6-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519094143/d703747d6k.htm",
+      "chars": 1356,
+      "sha256": "eeeacff84e2f50f12614ebac766af433311bc8bcdcfc8b3e93923c8a71971ffb"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-04-01",
+      "accession": "0001193125-19-094143",
+      "document": "EX-1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519094143/d703747dex1.htm",
+      "chars": 6783,
+      "sha256": "828aec01a899b0bfa0b51e84d5b76c57638cbd12bdd5ac84ddaea30c540b079b"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-04-01",
+      "accession": "0001193125-19-094143",
+      "document": "EX-2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519094143/d703747dex2.htm",
+      "chars": 294919,
+      "sha256": "66fa4bba71e6a5291d2176c741dc3627b1e245f70d965c05b1f54de22e007eee"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-04-05",
+      "accession": "0001193125-19-098618",
+      "document": "6-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519098618/d727251d6k.htm",
+      "chars": 1493,
+      "sha256": "6a7a4972d1d3114718628b8407e7d01adaf533cf78def150a28df3e9d6508907"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-04-05",
+      "accession": "0001193125-19-098618",
+      "document": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519098618/d727251dex991.htm",
+      "chars": 1510,
+      "sha256": "6bfba780bf5245ca8edd3aa1f660aea5260bdfa1a48dd6b7b6783759dd8b1098"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-04-05",
+      "accession": "0001193125-19-098618",
+      "document": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519098618/d727251dex992.htm",
+      "chars": 5651,
+      "sha256": "2976df6947adb529923ffbbc629b2c72bfc09fc01198f9ce1eceb5816f8f00d3"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-04-05",
+      "accession": "0001193125-19-098618",
+      "document": "EX-99.3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519098618/d727251dex993.htm",
+      "chars": 305928,
+      "sha256": "0259b0c0dfc8ddbbfb913e6a5824fafd8747bbc6fb31c2dbd95e97ac53618fcb"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-04-05",
+      "accession": "0001193125-19-098618",
+      "document": "EX-99.4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519098618/d727251dex994.htm",
+      "chars": 7459,
+      "sha256": "5784bc3acebfab8de87a65ecc32bc745d3a6606daaa6fe5a4d8e5bedc6dcb535"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-04-05",
+      "accession": "0001193125-19-098618",
+      "document": "EX-99.5",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519098618/d727251dex995.htm",
+      "chars": 406979,
+      "sha256": "22356da4cde497f98c0d7d17c856470bdb95b8a61970c24fa44cf6bb5192a819"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-04-30",
+      "accession": "0001193125-19-128371",
+      "document": "6-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519128371/d738750d6k.htm",
+      "chars": 1301,
+      "sha256": "e72f505a8d3737c93eec354855208179bcfb16a9e5d50b4836569701dcaec9a4"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-04-30",
+      "accession": "0001193125-19-128371",
+      "document": "EX-1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519128371/d738750dex1.htm",
+      "chars": 4935,
+      "sha256": "5b07df1a8e32517f2707805fb40200d4eaefaeb4a57aafa3d0d0a481da837fdb"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-05-01",
+      "accession": "0001193125-19-131628",
+      "document": "6-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519131628/d705708d6k.htm",
+      "chars": 1739,
+      "sha256": "ba92bd0926887b8bd743801e246a2b6b9eaed6d1279f62cf163200eb61d63d81"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-05-01",
+      "accession": "0001193125-19-131628",
+      "document": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519131628/d705708dex991.htm",
+      "chars": 14923,
+      "sha256": "37994ed149cf556bdf729931c0017a2031f91810b496cf41b6c61342849959b3"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-05-01",
+      "accession": "0001193125-19-131628",
+      "document": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519131628/d705708dex992.htm",
+      "chars": 89740,
+      "sha256": "288ac49e7841d802bb583ceb0812241dc1d96f36f6d2305756f4c0cbfbfcf30c"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-05-01",
+      "accession": "0001193125-19-131628",
+      "document": "EX-99.3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519131628/d705708dex993.htm",
+      "chars": 48643,
+      "sha256": "0ec418dc2e84d6c8ecfb85b3c5b6e791cd8bfb0cd754baf81ea2832ea08589ab"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-05-01",
+      "accession": "0001193125-19-131628",
+      "document": "EX-99.4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519131628/d705708dex994.htm",
+      "chars": 3423,
+      "sha256": "fa2f51b8cb2aafa00ccc47c79a02466b9f84f2f538c076746a4d07303cdefa61"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-05-01",
+      "accession": "0001193125-19-131628",
+      "document": "EX-99.5",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519131628/d705708dex995.htm",
+      "chars": 3451,
+      "sha256": "6fb8602cd8572a6f1431df3f59cdcfbc78da37a86ea7b097cb06b23a7b74b5c7"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-05-08",
+      "accession": "0001193125-19-141059",
+      "document": "6-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519141059/d743624d6k.htm",
+      "chars": 1374,
+      "sha256": "8eefb2803b7e641ca03fc73bb53aba1506ac4187cb367321f504d954689d0285"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-05-08",
+      "accession": "0001193125-19-141059",
+      "document": "EX-1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519141059/d743624dex1.htm",
+      "chars": 1625,
+      "sha256": "be1f48e4c95cbeb3b6009b5fcf8009e79cfef3fe11f8536e80fbd21e25dcc131"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-05-08",
+      "accession": "0001193125-19-141059",
+      "document": "EX-2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519141059/d743624dex2.htm",
+      "chars": 4091,
+      "sha256": "bd6d26c69fbe8ef29625ff2066b3e7922d609ade87d70836876ee7e551da44f1"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-07-15",
+      "accession": "0001193125-19-193951",
+      "document": "6-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519193951/d778425d6k.htm",
+      "chars": 1386,
+      "sha256": "4f147f8430acb86075bfdb27f95fcf767c7b7f7466a9a73be4d6f19436c5c376"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-07-15",
+      "accession": "0001193125-19-193951",
+      "document": "EX-1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519193951/d778425dex1.htm",
+      "chars": 3301,
+      "sha256": "b4c755d13b8afddcffd140961645da83c2d35ffd1a8e13e88332e289d17e4eb1"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-07-15",
+      "accession": "0001193125-19-193951",
+      "document": "EX-2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519193951/d778425dex2.htm",
+      "chars": 1965,
+      "sha256": "84e439efd4b0e189db41c4147ba02d811771e75c91cd31203c5b449030df2f1f"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-07-25",
+      "accession": "0001193125-19-202344",
+      "document": "6-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519202344/d778047d6k.htm",
+      "chars": 1748,
+      "sha256": "93ddd6275532c3bec6680f92f1ca9b576a5d49c87d3a10c6bec34c696a0f2bde"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-07-25",
+      "accession": "0001193125-19-202344",
+      "document": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519202344/d778047dex991.htm",
+      "chars": 16346,
+      "sha256": "ef3d0488c95253cae78152e2309f52a4c7d33589221039d9537a7a0590d35ec8"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-07-25",
+      "accession": "0001193125-19-202344",
+      "document": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519202344/d778047dex992.htm",
+      "chars": 83867,
+      "sha256": "46cd15909e35dc3a3d6b5699a037b8bfc6cb1f0040716197df8c6e23abdde169"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-07-25",
+      "accession": "0001193125-19-202344",
+      "document": "EX-99.3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519202344/d778047dex993.htm",
+      "chars": 54787,
+      "sha256": "116396f8f9c9812a7a03be70729a6445abe492ca08628cfaf5b3a3711e189437"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-07-25",
+      "accession": "0001193125-19-202344",
+      "document": "EX-99.4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519202344/d778047dex994.htm",
+      "chars": 3425,
+      "sha256": "866f368a05f86fcb301a26ca2f4dfbb6fc6ff208423dcda8a8ee3475b12ffb70"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-07-25",
+      "accession": "0001193125-19-202344",
+      "document": "EX-99.5",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519202344/d778047dex995.htm",
+      "chars": 3453,
+      "sha256": "38e9ee295fb04e4c090c951393e31e3d04cd1a6210e933aa774a8347067355db"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-11-01",
+      "accession": "0001193125-19-281162",
+      "document": "6-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519281162/d815943d6k.htm",
+      "chars": 1765,
+      "sha256": "0163ec8c533e3ef4dff83784d8d49e80c229b56bca9dc309ccbef7ec922ae14b"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-11-01",
+      "accession": "0001193125-19-281162",
+      "document": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519281162/d815943dex991.htm",
+      "chars": 15110,
+      "sha256": "f0d2c721199ad377c132e4bf5534a74b6b1be86323493ea0e43ad4252ceb84e1"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-11-01",
+      "accession": "0001193125-19-281162",
+      "document": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519281162/d815943dex992.htm",
+      "chars": 91109,
+      "sha256": "43cbce87ab848cf7b04f9d0e0dc3fc0793d7bc1dd5265ddf5e7bde0915989e2b"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-11-01",
+      "accession": "0001193125-19-281162",
+      "document": "EX-99.3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519281162/d815943dex993.htm",
+      "chars": 54686,
+      "sha256": "f37b9b78683b471129787058a9772c964d42a5754f81dcc9845e3b1a1a882ad6"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-11-01",
+      "accession": "0001193125-19-281162",
+      "document": "EX-99.4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519281162/d815943dex994.htm",
+      "chars": 3428,
+      "sha256": "9fa834487ea54e6e33e3c2856e99895efa4d5e8ec3e4b9a9bebac312930e9f42"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-11-01",
+      "accession": "0001193125-19-281162",
+      "document": "EX-99.5",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519281162/d815943dex995.htm",
+      "chars": 3456,
+      "sha256": "669029ddf1c278f55beb80b1268b0b6f637f3230b9ab50c4a91464c77a151d3f"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-11-01",
+      "accession": "0001193125-19-282112",
+      "document": "6-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519282112/d825946d6k.htm",
+      "chars": 1308,
+      "sha256": "40822203a6118f44ad6bdb58fde41537659be81475eb8101443c0cb2252d84fa"
+    },
+    {
+      "form": "6-K",
+      "filed": "2019-11-01",
+      "accession": "0001193125-19-282112",
+      "document": "EX-1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519282112/d825946dex1.htm",
+      "chars": 1284,
+      "sha256": "66906b383edb142618da8bf309cf73543a1f82e7c7a704d26ff5a30a40faff35"
+    }
+  ],
+  "fred_series_basis": {
+    "A191RL1Q225SBEA": "as published on the date (ALFRED)",
+    "BAA10Y": "as published on the date (ALFRED)",
+    "BUSINV": "as published on the date (ALFRED)",
+    "CP": "as published on the date (ALFRED)",
+    "CPIAUCSL": "as published on the date (ALFRED)",
+    "DGS10": "as published on the date (ALFRED)",
+    "DRTSCILM": "as published on the date (ALFRED)",
+    "ECIALLCIV": "as published on the date (ALFRED)",
+    "FDEFX": "as published on the date (ALFRED)",
+    "FEDFUNDS": "as published on the date (ALFRED)",
+    "FYFSGDA188S": "as published on the date (ALFRED)",
+    "GDP": "as published on the date (ALFRED)",
+    "GGGDTAUSA188N": "as published on the date (ALFRED)",
+    "GGNLBADEA188N": "as published on the date (ALFRED)",
+    "GGNLBAESA188N": "as published on the date (ALFRED)",
+    "GGNLBAFRA188N": "as published on the date (ALFRED)",
+    "GGNLBAITA188N": "as published on the date (ALFRED)",
+    "GGNLBAJPA188N": "as published on the date (ALFRED)",
+    "GGNLBAUSA188N": "as published on the date (ALFRED)",
+    "GGNLBAXMA188N": "today's FRED file, period-end rule (ALFRED has no vintage of it on that day)",
+    "HOUST": "as published on the date (ALFRED)",
+    "ISRATIO": "as published on the date (ALFRED)",
+    "M2SL": "as published on the date (ALFRED)",
+    "M2V": "as published on the date (ALFRED)",
+    "MTSDS133FMS": "as published on the date (ALFRED)",
+    "NBCABIS": "as published on the date (ALFRED)",
+    "NCBEILQ027S": "as published on the date (ALFRED)",
+    "NEWORDER": "as published on the date (ALFRED)",
+    "NFCI": "as published on the date (ALFRED)",
+    "PPIACO": "as published on the date (ALFRED)",
+    "PURANUSDM": "as published on the date (ALFRED)",
+    "QDEGAM770A": "as published on the date (ALFRED)",
+    "QESGAM770A": "as published on the date (ALFRED)",
+    "QFRGAM770A": "as published on the date (ALFRED)",
+    "QITGAM770A": "as published on the date (ALFRED)",
+    "QJPGAM770A": "as published on the date (ALFRED)",
+    "QUSGAM770A": "as published on the date (ALFRED)",
+    "QUSHAM770A": "as published on the date (ALFRED)",
+    "QUSPAM770A": "as published on the date (ALFRED)",
+    "QXMGAM770A": "as published on the date (ALFRED)",
+    "RECPROUSM156N": "as published on the date (ALFRED)",
+    "T10Y2Y": "as published on the date (ALFRED)",
+    "TABSNNCB": "as published on the date (ALFRED)",
+    "TLBSNNCB": "as published on the date (ALFRED)",
+    "TLPWRCONS": "as published on the date (ALFRED)",
+    "UMCSENT": "as published on the date (ALFRED)",
+    "UNRATE": "as published on the date (ALFRED)",
+    "USREC": "as published on the date (ALFRED)",
+    "WALCL": "as published on the date (ALFRED)"
+  },
+  "run_status": "COMPLETE",
+  "coverage": {
+    "evaluated": 20,
+    "not_computable": 0,
+    "not_evaluable": 0,
+    "incomplete": 0,
+    "unrecorded": 0,
+    "check_resolved": 4,
+    "check_flagged": 14,
+    "check_passed": 2
+  },
+  "provider_outages": [],
+  "outputs": {
+    "fetched_api_data/financial_statements.json": "c73db1d36822e8b9a0b1479e77b1459b7881d53c9257a8106d07b13d01585070",
+    "fetched_api_data/index.md": "69055b9b22e3f7f10ef30eedb787c665aaddad0f617b9da9635c08972ad485b5",
+    "fetched_api_data/macro_data.json": "73731f69eec6675ba9a9adc021f02d04719a6074087d0a1328d9dbf6c63f7a34",
+    "fetched_api_data/market_data.json": "aa4078aeae66cb34d13d25ec094966397a147a59589d391ca3d0e29f064196f5",
+    "fetched_api_data/raw_factor2_demand_drivers.json": "e9e4defa81b205fb724839752e944d6ffa1c0961872f7d625951053314dcaf35",
+    "fetched_api_data/raw_fred_macro_payload.json": "73731f69eec6675ba9a9adc021f02d04719a6074087d0a1328d9dbf6c63f7a34",
+    "fetched_api_data/raw_macro_regime.json": "7d84f44d572ad26d2066c22fd55552d0ca06ffc053efda34d225a0013334506b",
+    "fetched_api_data/raw_sec_edgar_financials.json": "c73db1d36822e8b9a0b1479e77b1459b7881d53c9257a8106d07b13d01585070",
+    "fetched_api_data/raw_world_bank_demographics.json": "0e85d160a4899c86289a4b58c2462d9a7cc479818b70eb57a339bcdc187cdc05",
+    "fetched_api_data/raw_yfinance_info_CCJ.json": "f82bbd9011534ffdb46ce99a53310ec87ccc59360b758c954edaf46d74ba2885",
+    "fetched_api_data/raw_yfinance_market_payload.json": "22386a513dcc668a27509e65715d936d0817076bbbe0e942c204f65e2085d06b",
+    "full_report.md": "0bd1c48c5ca9ffa18f41621e4f55a0134c9b96f4af50a6c73c0035bb16101655",
+    "homm_30_factor_CCJ_report.aux": "00c6fa448a74dc2cd2f2e1bc0c8e94fe3118cf0b195e4c35cb91a318575ab64c",
+    "homm_30_factor_CCJ_report.log": "130251cfbf449c4efe3d5ed869045929cada404489d96ca35f99bc8bcfb88472",
+    "homm_30_factor_CCJ_report.out": "7f1154e008d5aaab99dd566d3e4ea5ee16d58c1cc5982f6477667726149fa43d",
+    "homm_30_factor_CCJ_report.pdf": "0a7efb8ed6e003264c119e9ac6d375844b1ffe76d13d9b1ccf10928b28563fb4",
+    "homm_30_factor_CCJ_report.tex": "ce85ba68b32c59790cc76fe9b23c039e1659b59a6fa3aff0b4dd5c67a120f36b",
+    "homm_30_factor_CCJ_report.toc": "94dcc1569398bb1efcc601d72cf0e39eda405d520bf3074632ce201c856477a5",
+    "homm_30_factor_CCJ_scoring.xlsx": "aa3852b6b240752e78fcf232920094f52a56ef0a5e440697ee20deeec8751872",
+    "report_data.json": "2f716a336129a1569b346f326d32689e732514a4695185116b5fec0ed2d4d399"
+  }
+}

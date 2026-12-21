@@ -1,0 +1,1235 @@
+{
+  "schema_version": 2,
+  "run_id": "e72ef08781c841889d3b006018535fd5",
+  "started_at": "2026-10-24T15:12:16Z",
+  "finished_at": "2026-10-24T19:03:36Z",
+  "duration_seconds": 13879.8,
+  "listing": "SAX:XETR",
+  "price_symbol": "SAX.DE",
+  "analysis_date": "2019-05-28",
+  "as_of_date": "2019-05-28",
+  "anonymize": true,
+  "git_commit": "c902c55f0125a356a4b4a354f27837dfb05ead60",
+  "git_branch": "main",
+  "git_dirty": true,
+  "python_version": "3.14.6",
+  "platform": "macOS-26.4.1-arm64-arm-64bit-Mach-O",
+  "lock_sha256": "9c692a1b3b5c03c5a3b86035a1617bd09888d4bd60e53801c600fffd458e9835",
+  "lock_mismatches": [],
+  "cli_version": "2.1.296 (Claude Code)",
+  "configured_models": {
+    "model": "opus",
+    "effort": "xhigh"
+  },
+  "llm_calls": {
+    "llm_available": true,
+    "calls_attempted": 92,
+    "calls_succeeded": 92,
+    "calls_failed": 0,
+    "cache_hits": 0,
+    "estimated_cost_usd": 61.1813,
+    "cost_unreported_calls": 0,
+    "cache_read_tokens": 30523525,
+    "cache_write_tokens": 3112513,
+    "warned": []
+  },
+  "steps": [
+    {
+      "step_id": "Step1Archetype",
+      "tier": "default",
+      "prompt_sha256": "871c0bb3b6d4af0254d0e6bedfcb2a506629cd897bd7dd68ee657250bfc430f9",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Step1_5Discovery",
+      "tier": "default",
+      "prompt_sha256": "c4089367d4adf2a28b3fd0d057a4f91c61e93b38cde5262594197a0402364323",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 1",
+      "tier": "cheap",
+      "prompt_sha256": "9d3e7536fee2aaad843c632fd9363276c61d83143adda9ea81351334970600f6",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 1 check",
+      "tier": "cheap",
+      "prompt_sha256": "59019195d12c8be735554504e8a5ac56f1e9ec601848fc7bab54a11122798186",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 1 redo",
+      "tier": "cheap",
+      "prompt_sha256": "c97254cd81fe3e81ef9b3b498d4acd4cdde4cdb999aa58ff2bd74ce7cfa831c5",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 1 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "e098c1469204367bd3b2d48b71fd9014d78908565239fecd1a896353b9b0a5f9",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 2",
+      "tier": "cheap",
+      "prompt_sha256": "8183a096798a21e7c77f9cb76a0dad2949ddcf3f7c29af7ff882ddf4717ac00e",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 2 check",
+      "tier": "cheap",
+      "prompt_sha256": "8f967c941eef55453db38355311b35f16a500acd266df2574536db89b9bb975e",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 2 redo",
+      "tier": "cheap",
+      "prompt_sha256": "090d0e24cd98c26ad82dac754ed8954ff7caa2cee331154e42a0aaf742d47b62",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 2 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "e16e869abb0cdcc2c2384237339164f2da34bc419fd2d3446a4b205c4bf37d6c",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 3",
+      "tier": "cheap",
+      "prompt_sha256": "b6b5c060cfcbff04ecfe7683996dfc25d4a9d8f2131861bfe76b4c78c973a348",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 3 check",
+      "tier": "cheap",
+      "prompt_sha256": "e1cd9c5a20f3254e94d34ac130c0781cca4f78327a2cf1b84198ecb6e77d1ed7",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 3 redo",
+      "tier": "cheap",
+      "prompt_sha256": "baa424251833b3b772260b49348fe431f8d3a17b6203197ec85b5002487c670d",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 3 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "cbc2dde400228091300f278a1f13a089e8ce461f27b39d2cdd2822b3543b9395",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 4",
+      "tier": "cheap",
+      "prompt_sha256": "8cfe24130a28de9bf88541a45662ee7a085b6954c1514829945a7bc5c0bd6cc6",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 4 check",
+      "tier": "cheap",
+      "prompt_sha256": "c12889cec6c5c4c016e5cba909252d040fec8277bba3e883e13e075902752752",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 4 redo",
+      "tier": "cheap",
+      "prompt_sha256": "5f30b98e3afb512d62a48ae245bdd6eb67719f60fc368e1cb554e501374ebda4",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 4 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "98aee0b79da7d3a7c4d763eab8798503c6e28549f77e3cd5b9b615afa3313272",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 5",
+      "tier": "cheap",
+      "prompt_sha256": "a82058c3ada0ab49a876b567ee1a50ae4b44eb4e9908801bd7a746db54ef5d36",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 5 check",
+      "tier": "cheap",
+      "prompt_sha256": "848b652848f4871325d6a09971989f08c870ee75a2fa6f7de518ac28fcf97f65",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 5 redo",
+      "tier": "cheap",
+      "prompt_sha256": "a10e19993eac8d14dd3411e6d532173ab283a18d08e2eb9c7ea535b2f400aac8",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 5 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "d52f5b8e1c37a3cb6027490dc7eb99179ed1dcf32aecff27d26d6dc4fe54ca2a",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 6",
+      "tier": "default",
+      "prompt_sha256": "395b3bcc39fe8254875a0131c421918dd30aa4e5566a53ea26a593e4d65c9914",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 6 check",
+      "tier": "default",
+      "prompt_sha256": "d07b474704a4dd25ddd1cdcf259dfc652538f067426a71bcd698677137f4a29e",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 6 redo",
+      "tier": "default",
+      "prompt_sha256": "f6f6ebc1fcc9c22cebe502e14e0889ec75b8f1016d013d414bb5c3c55930ee06",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 6 recheck",
+      "tier": "default",
+      "prompt_sha256": "faf86a80c41cd2634cbc808c90c107ab21b5fdf2e8f0749e1ff113f37484e5bf",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 7",
+      "tier": "default",
+      "prompt_sha256": "39fb84e47f28360e715da296ce98b83aad305854f3010e30872de2e2c210c8fb",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 7 check",
+      "tier": "default",
+      "prompt_sha256": "7afc5a80818b62537007d61a2da9580d47a55076553170c338994cb063b546cc",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 7 redo",
+      "tier": "default",
+      "prompt_sha256": "3bc36eb48b09e9afaab4389a040863dc458c95e7b0769dd632c2c12e5b6b648a",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 7 recheck",
+      "tier": "default",
+      "prompt_sha256": "422eec8f000f583eccdfe7f14b2f668eff82fb796cf0e36918d65fca8921700a",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 8",
+      "tier": "cheap",
+      "prompt_sha256": "e3feab2d31b87a41776fee298567b75afb03389b7d8ffd9af1afcd48edbe305a",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 8 check",
+      "tier": "cheap",
+      "prompt_sha256": "5b6e54c9ed82d281705d4b86ea2b5846f6496120d171e4319576f99ef28c48c4",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 8 redo",
+      "tier": "cheap",
+      "prompt_sha256": "1cb45130b19c8704a7ca0b01ccdf44535eecad41eacefa9d2ec0f7ea551420eb",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 8 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "d53d2d19b59cb0d2740aa73da184e75cec4a531bfb9ad036f89e8cccf284edf0",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 9",
+      "tier": "cheap",
+      "prompt_sha256": "3cc1c9c1ac787c35afeb9a784f22b46808a00a8b1bb7bc1bd3933c5230d30007",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 9 check",
+      "tier": "cheap",
+      "prompt_sha256": "e51f25b3cb84df3a18c9c8ee91920c85ef7d271194e030552d83c45d87d55a30",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 9 redo",
+      "tier": "cheap",
+      "prompt_sha256": "231faade14731d6bcb1e8c7f1813b188189d0dcd44ffea3deeeeecb3c65f6dce",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 9 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "e7a1c10f20191dfe8841d1344eaf59eba2fe9a7d2b2362eed54b22cc033ed0ae",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 10",
+      "tier": "cheap",
+      "prompt_sha256": "9105bb29615de3fadcc0b05ee99610ba9098229fcbfc0b1021d8b67cd19ae083",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 10 check",
+      "tier": "cheap",
+      "prompt_sha256": "ebac75acec6f826289b20b060fb43248a3f35939d5c38626c36382eb55d15144",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 10 redo",
+      "tier": "cheap",
+      "prompt_sha256": "f32559fd819a1309954d2d1a60d493dfb7cd5f4d710ca5346b944a184358fe04",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 10 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "c383b6775e7505841ff6743372bb0abdfcef2f21d15b1dafd2ae583c0858c5f6",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 11",
+      "tier": "cheap",
+      "prompt_sha256": "1cd85da01a0efbc847739229edf6aa5d8d21aafcc719840304cc447b3b7e16fc",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 11 check",
+      "tier": "cheap",
+      "prompt_sha256": "1a2ac37650b89b984a146cc2e7045c2c478a561a53c649290b72ee690d858f3c",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 11 redo",
+      "tier": "cheap",
+      "prompt_sha256": "9d019bf8479f2cecbefde36d0ef7775a4b9d4d1a3308a60992bfe7d8bc021999",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 11 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "421f65aa3dd9c2a955d1d48a3df3884dd7cf0407e5af267ab1d61e8f4f966e14",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 12",
+      "tier": "cheap",
+      "prompt_sha256": "e57721a0924b9bee292f5d0bb037897aba50e7653436f5dd1548fed57e99e3fa",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 12 check",
+      "tier": "cheap",
+      "prompt_sha256": "609e286b7cd28f78ab366e0d13e225f393fafd52fad20ba39769dc0f96c840a6",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 12 redo",
+      "tier": "cheap",
+      "prompt_sha256": "db8324ebec69cf98beb8f48fccbc801e061b8ff448a5e7c0c182b453d57e6eb9",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 12 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "5fef1bc1a8164c2f5002de25a05c07b98deb3f2fe973defa6cab7a437d1a7220",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 13",
+      "tier": "deep",
+      "prompt_sha256": "b0b284192713503fae2479673b0af8d19df95a047f75ec4bc635ed814c313995",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 13 check",
+      "tier": "deep",
+      "prompt_sha256": "a605cb1c7f1812b972176af55d184d9f134a14756be52f0b70aa11b4390700b2",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 13 redo",
+      "tier": "deep",
+      "prompt_sha256": "bd6074cb14740cff0b756977e30bea11c002dd56e4648ba931485c82b8f765d5",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 13 recheck",
+      "tier": "deep",
+      "prompt_sha256": "7d2a5b6ddbf4b15d020de7b7df2275cf920f4485cc50b382c151c9e24dec73f1",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 14",
+      "tier": "cheap",
+      "prompt_sha256": "514801ba3252f96913c5558c89bbf9d0193f71020b70df908b5dd81b2ae05f8d",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 14 check",
+      "tier": "cheap",
+      "prompt_sha256": "277cbd47f8be2731ce0f7307d70dfbb5303bdd041beaf4ebb12cb40c6baa7ed9",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 14 redo",
+      "tier": "cheap",
+      "prompt_sha256": "fe70680ee565e1802154ec6679b936eab5a8f360056fa7c3d8200b0be3ed869a",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 14 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "21ad70f18c433ddbb4b9ba41caf200cfc5b3d9cd854fc7cc00f1119ebc88b64c",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 15",
+      "tier": "cheap",
+      "prompt_sha256": "8a23d993db50e0f2b789e18e33587ad9b1c3577584a236e718b8cb76b59a75bb",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 15 check",
+      "tier": "cheap",
+      "prompt_sha256": "fb8fefe0bfd3ed4d58f6a9c3b97224defd0c567d385bc45dab5d7c29f0d70d38",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 15 redo",
+      "tier": "cheap",
+      "prompt_sha256": "b4a631f14b767204cb37dd8a5191002d797faba5181408681a532ca8f982973e",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 15 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "db0674bc9cd6e046ffa4ced589982a2b98bcf805e52c28961b40de41765a15a6",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 16",
+      "tier": "default",
+      "prompt_sha256": "7e39b50a32a9e79d42ab1b0142faf951e4ff8bea6b756053ae83f77d449d3477",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 16 check",
+      "tier": "default",
+      "prompt_sha256": "d20e1c5f0bac8a3a6580e6e40770c66493a1de9217350228dcd83c351ebacd09",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 16 redo",
+      "tier": "default",
+      "prompt_sha256": "d91655254f71bc31eec3382e15430395ecf657d3217b53abe94ba4d622e90260",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 16 recheck",
+      "tier": "default",
+      "prompt_sha256": "beca90b52e829938e1a89964a48733148f77b08ca38a271d0db73aa7730d76ee",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 17",
+      "tier": "default",
+      "prompt_sha256": "52ce30918bde54d5ab7df23542e9ce7aeaef606f99a07c23e1ba4fbab860dd3f",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 17 check",
+      "tier": "default",
+      "prompt_sha256": "d01f07689da36cceaee8a24ba8cd59f1ce54ee22f9c39496942dd50840f23ea2",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 17 redo",
+      "tier": "default",
+      "prompt_sha256": "fe2e366b14b59d4f14eccc1f5f7ffcac706fdfe3c860c16c1a5f63152f606f00",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 17 recheck",
+      "tier": "default",
+      "prompt_sha256": "fe8e60fc6de0cc04493fb847a31677f52750b96f92285d7e056272e5abd26a5e",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 18",
+      "tier": "cheap",
+      "prompt_sha256": "d42b08dbc75eb93096646800870b6ae5a0cf4d4f1febb42c16e6ce00d9c32738",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 18 check",
+      "tier": "cheap",
+      "prompt_sha256": "c68b982afb81d42190193578cc0e647fce4a674c7f819fee4ea9c96a06a84602",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 19",
+      "tier": "cheap",
+      "prompt_sha256": "48a80b65a4cda01d7e8af026ea2de92855614b431a4cbde31ab5f456fc2e0d89",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 19 check",
+      "tier": "cheap",
+      "prompt_sha256": "3cbee4f2bb45cbf2ad76eea69620950c3b6ba29df3e4592af995cde32aabb3e4",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 19 redo",
+      "tier": "cheap",
+      "prompt_sha256": "6314a906b0640acfca9dcdd5d55d2fc68d0d5e2a1246e2dd86cedf5a000f3bed",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 19 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "c2e7e9a1ddacda2d3e0781c17ea583f43aa8f0568e9633e81b9081b5ee3225c6",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 20",
+      "tier": "cheap",
+      "prompt_sha256": "3a7919244b25d7c498035c0d56b146ca452a4a38eee019c30dab049524a62c14",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 20 check",
+      "tier": "cheap",
+      "prompt_sha256": "c2a85bb0f9f252f85c5256ded2aa817591b0d028cfd5220fc7c649661c0ccf10",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 20 redo",
+      "tier": "cheap",
+      "prompt_sha256": "f4a16e8a44f8a520dedd887edcc88241563cc960c833fdb46092ebf55697a246",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 20 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "067bd43e4026bc7dc7ef1571026b9b1cc9a42c989466fd251d0322c12673c2f3",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Forensic",
+      "tier": "default",
+      "prompt_sha256": "b701a29384270d8c3e187b7069e5c190d9f2740f2eb21b106de9fe980c84527d",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Point 21",
+      "tier": "cheap",
+      "prompt_sha256": "d6a36cfee9aa6a0c62c1adc2e9ac991eff1727c4d4e1d69d8302d658036602a5",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Point 22",
+      "tier": "cheap",
+      "prompt_sha256": "9eb7025c7d642e889eaaf7d5365a5cabf14bcaab7b9680f5396002e5cb6ada73",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Point 23",
+      "tier": "cheap",
+      "prompt_sha256": "c56293ca41955dadb5de5ba600dbd22594c0c2c8adf1563c94284ffc89d8707d",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Point 24",
+      "tier": "default",
+      "prompt_sha256": "13aff06858b3fb95892fc062cf2189abf9c1dd3a8ac07240d73bbc5f489905af",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Point 25",
+      "tier": "cheap",
+      "prompt_sha256": "c40a7f01e0835aaeb7c6e34afcfa2d93525e46978846c2e7ad4797739f4cde4f",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Point 26",
+      "tier": "cheap",
+      "prompt_sha256": "23a05537ec586fa6f9b854f19b3d3487edd1b76c0a6d3f2a980e9490c4a1b417",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Point 27",
+      "tier": "cheap",
+      "prompt_sha256": "f2f57b8889d57fa6e38edd2587ef0651aad7c96335696f08971ddcf33f83e241",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Point 28",
+      "tier": "cheap",
+      "prompt_sha256": "405df046ee84255e084b730d88c89e576856ba84fe62ea15ee8de36c2159c71f",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Point 29",
+      "tier": "default",
+      "prompt_sha256": "461e7de8f3b344a9710e671440942c20713e4a8ecf4655f7590d5c1c9baf83c2",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Point 30",
+      "tier": "cheap",
+      "prompt_sha256": "142b5d1e04fca339cc24426e90ec4877c57ae22e6450a38cd163069f7eba76b6",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Chapter2",
+      "tier": "cheap",
+      "prompt_sha256": "38119e9436b1267b72c377cf73c57205444f67b3ed3c08b4efebd7c6309091be",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    }
+  ],
+  "input_provenance": {
+    "market": {
+      "beta_provenance": "OLS_VS_SPY_DAILY",
+      "commodity_cost_data_provenance": "UNAVAILABLE",
+      "commodity_spot_price_provenance": "UNAVAILABLE",
+      "comparison_fund_provenance": "UNAVAILABLE",
+      "debt_to_gdp_provenance": "UNAVAILABLE",
+      "dividend_yield_provenance": "UNAVAILABLE",
+      "enterprise_value_provenance": "UNAVAILABLE",
+      "forward_pe_provenance": "UNAVAILABLE",
+      "historical_5y_median_ev_ebitda_provenance": "UNAVAILABLE",
+      "historical_5y_median_pb_provenance": "UNAVAILABLE",
+      "historical_5y_median_ps_provenance": "UNAVAILABLE",
+      "industry_fund_flow_provenance": "UNAVAILABLE_NO_SEC_FUND",
+      "industry_ps_history_provenance": "SEC_EDGAR_XBRL",
+      "insider_activity_provenance": "UNAVAILABLE",
+      "insider_register_provenance": "UNAVAILABLE",
+      "market_cap_provenance": "YFINANCE_SHARES_HISTORY",
+      "market_data_provenance": "YAHOO_PRICE_HISTORY",
+      "military_expenditure_provenance": "UNAVAILABLE",
+      "options_implied_volatility_provenance": "UNAVAILABLE",
+      "order_backlog_provenance": "UNAVAILABLE",
+      "peer_median_ev_ebitda_provenance": "SEC_EDGAR_XBRL",
+      "peer_median_pb_provenance": "SEC_EDGAR_XBRL",
+      "peer_median_pe_provenance": "SEC_EDGAR_XBRL",
+      "peer_median_ps_provenance": "SEC_EDGAR_XBRL",
+      "peer_operating_margins_provenance": "UNAVAILABLE",
+      "peer_rows_provenance": "SEC_EDGAR_XBRL (peers found at the date)",
+      "policy_momentum_provenance": "UNAVAILABLE_NON_US_ISSUER",
+      "price_to_sales_provenance": "UNAVAILABLE",
+      "sector_10y_yield_beta_provenance": "REAL",
+      "sector_10y_yield_correlation_provenance": "REAL",
+      "sector_cpi_beta_provenance": "REAL",
+      "sector_cpi_correlation_provenance": "REAL",
+      "sector_etf_1y_return_provenance": "YAHOO_PRICE_HISTORY",
+      "sector_gdp_beta_provenance": "REAL",
+      "sector_gdp_correlation_provenance": "REAL",
+      "sector_industry_provenance": "YAHOO_PROFILE_TODAY",
+      "sector_m2_beta_provenance": "REAL",
+      "sector_m2_correlation_provenance": "REAL",
+      "sector_sentiment_beta_provenance": "REAL",
+      "sector_sentiment_correlation_provenance": "REAL",
+      "shares_outstanding_provenance": "YFINANCE_SHARES_HISTORY",
+      "spy_1y_return_provenance": "YAHOO_PRICE_HISTORY",
+      "valuation_history_provenance": "UNAVAILABLE"
+    },
+    "financials": {
+      "amortization_of_intangibles_provenance": "UNAVAILABLE",
+      "beneish_m_score_provenance": "UNAVAILABLE",
+      "cash_and_equivalents_provenance": "UNAVAILABLE",
+      "cash_to_debt_ratio_provenance": "UNAVAILABLE",
+      "cfroi_pct_provenance": "UNAVAILABLE",
+      "currency_conversion_provenance": "UNAVAILABLE",
+      "current_ratio_provenance": "UNAVAILABLE",
+      "debt_to_equity_ratio_provenance": "UNAVAILABLE",
+      "equity_method_investments_provenance": "UNAVAILABLE",
+      "forward_eps_growth_3yr_provenance": "UNAVAILABLE",
+      "fundamentals_data_provenance": "UNAVAILABLE",
+      "gross_profit_provenance": "UNAVAILABLE",
+      "historical_fcf_margin_series_provenance": "UNAVAILABLE",
+      "historical_gross_margin_series_provenance": "UNAVAILABLE",
+      "historical_total_debt_series_provenance": "UNAVAILABLE",
+      "insider_activity_provenance": "UNAVAILABLE",
+      "interest_expense_provenance": "UNAVAILABLE",
+      "net_fixed_assets_provenance": "UNAVAILABLE",
+      "operating_working_capital_provenance": "UNAVAILABLE",
+      "qualitative_ip_data_provenance": "UNAVAILABLE",
+      "real_estate_investment_property_net_provenance": "UNAVAILABLE",
+      "research_and_development_provenance": "UNAVAILABLE",
+      "revenue_growth_yoy_pct_provenance": "UNAVAILABLE",
+      "roic_pct_provenance": "UNAVAILABLE",
+      "segment_operating_profit_provenance": "UNAVAILABLE",
+      "short_term_investments_provenance": "UNAVAILABLE",
+      "total_debt_provenance": "UNAVAILABLE",
+      "total_dividends_paid_provenance": "UNAVAILABLE",
+      "total_liabilities_provenance": "UNAVAILABLE",
+      "wacc_pct_provenance": "UNAVAILABLE"
+    },
+    "macro": {
+      "buffett_ratio_provenance": "REAL",
+      "buffett_ratio_zscore_provenance": "REAL",
+      "business_inventory_provenance": "UNAVAILABLE",
+      "carbon_price_provenance": "UNAVAILABLE",
+      "commodity_index_yoy_provenance": "REAL",
+      "consumer_sentiment_provenance": "REAL",
+      "cpi_inflation_rate_provenance": "REAL",
+      "credit_cycle_provenance": "UNAVAILABLE_NON_US_ECONOMY",
+      "defense_spending_provenance": "UNAVAILABLE",
+      "eci_yoy_provenance": "REAL",
+      "elderly_population_growth_provenance": "REAL",
+      "fed_funds_change_yoy_provenance": "REAL",
+      "fed_funds_rate_provenance": "REAL",
+      "fed_funds_zscore_provenance": "REAL",
+      "fiscal_deficit_provenance": "UNAVAILABLE_NON_US_ECONOMY",
+      "gdp_growth_rate_provenance": "REAL",
+      "gov_expenditure_provenance": "REAL",
+      "green_subsidy_proxy_provenance": "REAL",
+      "internet_penetration_provenance": "REAL",
+      "m2_money_supply_yoy_provenance": "UNAVAILABLE",
+      "population_growth_provenance": "REAL",
+      "q_ratio_provenance": "REAL",
+      "q_ratio_zscore_provenance": "REAL",
+      "recession_probability_provenance": "UNAVAILABLE",
+      "regime_provenance": "REAL",
+      "shiller_cape_pe_provenance": "REAL",
+      "shiller_cape_zscore_provenance": "REAL",
+      "sp500_dividend_yield_zscore_provenance": "REAL",
+      "sp500_pe_ratio_provenance": "REAL",
+      "vix_index_provenance": "REAL",
+      "yield_spread_10y_2y_provenance": "REAL"
+    }
+  },
+  "documents": [
+    {
+      "form": "ANNUAL_REPORT",
+      "filed": "2019-03-25",
+      "accession": null,
+      "document": null,
+      "url": "https://ir.stroeer.com/media/document/6abbcaba-5f9c-411f-8583-0d7791894d82/assets/DE0007493991-JA-2018-EQ-D-00.pdf",
+      "chars": 511307,
+      "sha256": "c1a7fbfa0522a709e058a45da82abc0899699022978872f147fa7bc8df5f6542"
+    }
+  ],
+  "fred_series_basis": {
+    "A191RL1Q225SBEA": "as published on the date (ALFRED)",
+    "CLVMNACSCAB1GQDE": "as published on the date (ALFRED)",
+    "CPIAUCSL": "as published on the date (ALFRED)",
+    "CSCICP03DEM665S": "as published on the date (ALFRED)",
+    "CSCICP03GBM665S": "as published on the date (ALFRED)",
+    "DDDM01USA156NWDB": "as published on the date (ALFRED)",
+    "DEUCPIALLMINMEI": "as published on the date (ALFRED)",
+    "DEUPROMANMISMEI": "as published on the date (ALFRED)",
+    "DEUREC": "as published on the date (ALFRED)",
+    "DGS10": "as published on the date (ALFRED)",
+    "ECBASSETSW": "today's FRED file, period-end rule (ALFRED has no vintage of it on that day)",
+    "ECBDFR": "today's FRED file, period-end rule (ALFRED has no vintage of it on that day)",
+    "ECIALLCIV": "as published on the date (ALFRED)",
+    "FEDFUNDS": "as published on the date (ALFRED)",
+    "IR3TIB01DEM156N": "as published on the date (ALFRED)",
+    "IRLTLT01DEM156N": "as published on the date (ALFRED)",
+    "LRHUTTTTDEM156S": "as published on the date (ALFRED)",
+    "M2SL": "as published on the date (ALFRED)",
+    "NBXMBIS": "as published on the date (ALFRED)",
+    "NCBEILQ027S": "as published on the date (ALFRED)",
+    "PCU541810541810": "as published on the date (ALFRED)",
+    "PPIACO": "as published on the date (ALFRED)",
+    "TABSNNCB": "as published on the date (ALFRED)",
+    "TLBSNNCB": "as published on the date (ALFRED)",
+    "TLPWRCONS": "as published on the date (ALFRED)",
+    "UMCSENT": "as published on the date (ALFRED)"
+  },
+  "run_status": "COMPLETE",
+  "coverage": {
+    "evaluated": 30,
+    "not_computable": 0,
+    "not_evaluable": 0,
+    "incomplete": 0,
+    "unrecorded": 0,
+    "check_flagged": 18,
+    "check_resolved": 1,
+    "check_passed": 1
+  },
+  "provider_outages": [],
+  "outputs": {
+    "fetched_api_data/financial_statements.json": "c6c04f44751ced4812cf31e73c56158cc06db9d0b1ddb019679d25360d85ed70",
+    "fetched_api_data/index.md": "a5d7e8129d7f1a63a4846f66fd4d58f55ca8434f28df25f90eab3dc2775e856d",
+    "fetched_api_data/macro_data.json": "dbae2637439bb8f763b682c53791784148c6082707ce260cc16e50dcad68cde0",
+    "fetched_api_data/market_data.json": "97c66830ecfd9a6491ad92314e3d18edd66df477e5a8b5875b55b773775cb48c",
+    "fetched_api_data/raw_factor2_demand_drivers.json": "b7a526fa5aca4ff09f40231bd84c3f3225bf9f70c4f18f1b9f37454bcab477de",
+    "fetched_api_data/raw_fred_macro_payload.json": "dbae2637439bb8f763b682c53791784148c6082707ce260cc16e50dcad68cde0",
+    "fetched_api_data/raw_macro_regime.json": "7a2865dfaf3fdf6307e88260188e40164c24794f9c8f503aab3fcda2aaf2e967",
+    "fetched_api_data/raw_sec_edgar_financials.json": "c6c04f44751ced4812cf31e73c56158cc06db9d0b1ddb019679d25360d85ed70",
+    "fetched_api_data/raw_world_bank_demographics.json": "7075c719e6436c2285a3fbf44b051532fcade55e6e184468babb4be73e1e8480",
+    "fetched_api_data/raw_yfinance_info_SAX.DE.json": "8a60cf95f0f0c4a17f07a12c6ae079eb9dace8df58cd84329980df88a07913bf",
+    "fetched_api_data/raw_yfinance_market_payload.json": "1c002b1d7489fdb5e13a34d06bc61d55cb89699203d8f740e1ac13110f4f1590",
+    "full_report.md": "1947979242fb60716b92b90779597dd3bbecb2113ee6e3078d6a3c40fd701a20",
+    "homm_30_factor_SAX.DE_report.aux": "a707ccca9cb51b781e1be8963f6b2665e70ea70ad9121456b64969e3bd6100ff",
+    "homm_30_factor_SAX.DE_report.log": "52dd79ea92cdefbfac65a793933150c1bdd95be993490e2dd013400c134818c2",
+    "homm_30_factor_SAX.DE_report.out": "3ff3528e609b8e8a619ca5a6cbbd03ad7d2da802d45cdf3e3d25279c128c8742",
+    "homm_30_factor_SAX.DE_report.pdf": "661f71b90dca6d6615cf90c9c1fda8e4c1e68ee677ae8221f5a9676d72f0de61",
+    "homm_30_factor_SAX.DE_report.tex": "159c401c83e711b691702166a0d25ac9248fcf117e6dd9c1515630443802b331",
+    "homm_30_factor_SAX.DE_report.toc": "c9eb62d37db9aa0ad7897bce503628d5c3810b26e7b014572a36167600360e9d",
+    "homm_30_factor_SAX.DE_scoring.xlsx": "922661cbfc0061cf4431f57bec4610cfedd98d305390d361536723c1f8fb14c6",
+    "report_data.json": "22dbd6864b40a2461bdbe3b8405a129e11dc43812fd2c041dcd0f73873c9b47b"
+  }
+}

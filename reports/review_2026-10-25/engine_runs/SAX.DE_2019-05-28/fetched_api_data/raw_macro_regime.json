@@ -1,0 +1,13 @@
+{
+  "as_of_date": "2019-05-28",
+  "regime": "RECESSION",
+  "regime_rationale": "OECD peak-to-trough turning-point indicator (past the cycle peak and declining -- NOT a dated contraction) (FRED DEUREC) active",
+  "cape_provenance": "REAL",
+  "degraded_to_static_default_fields": [
+    "m2_money_supply_yoy",
+    "recession_probability",
+    "business_inventory_yoy",
+    "defense_spending_yoy",
+    "carbon_price_yoy_pct"
+  ]
+}

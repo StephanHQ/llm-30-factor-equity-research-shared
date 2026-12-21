@@ -1,0 +1,56 @@
+# CI for the Homm 30-factor engine (2026-10-05).
+#
+# One job, on every push and pull request: pyright, then the tests that need no
+# network (-m "not live and not slow"). tests/conftest.py blocks the network
+# (AI_STOCK_ANALYST_OFFLINE=1), so "needs no network" is checked, not assumed:
+# an unmarked test that reaches a provider fails and names the host. Nothing is
+# mocked. Minutes.
+#
+# The live suite (-m "not slow", against SEC EDGAR, FRED, Yahoo, World Bank and
+# CBOE) runs on a developer's machine only (user decision 2026-10-06: no
+# nightly live suite). On GitHub's runners it cannot pass: its first run there
+# (2026-10-06) failed 23 tests, 18 of which pass on an empty cache from a home
+# connection -- the providers refuse or throttle GitHub's servers -- and 5 of
+# which need a warm provider cache by design.
+#
+# No secrets are needed, and the qualitative layer (the `claude` CLI) is not
+# installed here; every test drives it through a test double.
+#
+# Every action is pinned to the commit of the named release.
+
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97  # v7.0.0
+        with:
+          python-version-file: .python-version
+      # The same .venv a developer uses (pyrightconfig.json points at it).
+      - name: Install the locked dependencies (hash-checked) into .venv
+        run: |
+          python -m venv .venv
+          .venv/bin/python -m pip install --require-hashes -r requirements-dev.lock
+      - name: Type check
+        run: .venv/bin/pyright
+      - name: Offline tests (network blocked, empty cache)
+        env:
+          AI_STOCK_ANALYST_OFFLINE: "1"
+          AI_STOCK_ANALYST_CACHE_DIR: ${{ runner.temp }}/provider-cache
+        run: .venv/bin/python -m pytest tests/ -q -m "not live and not slow" -p no:cacheprovider
+

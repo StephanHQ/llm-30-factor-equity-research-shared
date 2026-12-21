@@ -1,0 +1,7 @@
+{
+  "as_of_date": "2021-10-20",
+  "regime": "STAGFLATION",
+  "regime_rationale": "Elevated CPI YoY (+5.4%) without a crisis-level VIX spike; real-time recession probability 1.6% for 2021-08 as published (Chauvet-Piger, FRED RECPROUSM156N)",
+  "cape_provenance": "REAL",
+  "degraded_to_static_default_fields": []
+}

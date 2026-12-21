@@ -1,0 +1,9 @@
+{
+  "as_of_date": "2019-12-01",
+  "regime": "EXPANSION",
+  "regime_rationale": "No crisis/recession/stagflation/boom trigger on a complete read (VIX=12.62, real-time recession probability 2.8% for 2019-09 as published (Chauvet-Piger, FRED RECPROUSM156N), CPI YoY=1.77, CAPE=29.84)",
+  "cape_provenance": "REAL",
+  "degraded_to_static_default_fields": [
+    "carbon_price_yoy_pct"
+  ]
+}

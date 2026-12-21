@@ -1,0 +1,45 @@
+# AI_Stock_Analyst runtime dependencies -- the DIRECT ones, edited by hand.
+#
+# This file did not exist before 2026-09-01. Its absence is why the qualitative
+# LLM layer silently disabled itself on every checkout other than the one venv
+# it was hand-installed into: `is_llm_available()` returned False, every factor
+# fell back to deterministic scoring, and nothing reported that it had.
+#
+# Two files, two jobs (2026-10-05):
+#   requirements.txt   what the code imports, with lower bounds -- the
+#                      versions this codebase is known to run on. Edit this.
+#   requirements.lock  generated from it: every package of the full
+#                      dependency closure at one exact version, with hashes,
+#                      for Linux and macOS alike. Install from this:
+#                        pip install --require-hashes -r requirements.lock
+#   requirements-dev.txt / requirements-dev.lock  the same plus the tools
+#                      (pytest, pyright, uv); CI installs the dev lock.
+# Regenerate both locks with scripts/lock_dependencies.sh after editing either
+# .txt file. tests/test_dependency_lock.py fails when the code imports a
+# package neither file declares, or a lock falls behind its .txt.
+
+# --- core data / numerics -------------------------------------------------
+pandas>=3.0.5
+xlrd>=2.0.1            # pandas reads Shiller's CAPE workbook (.xls) through it; never imported by name
+numpy>=2.5.2
+pydantic>=2.13.4
+requests>=2.34.2
+
+# --- market & fundamentals data ------------------------------------------
+yfinance>=1.6.0
+duckdb>=1.5.5          # compact price-history cache (see src/dal/)
+
+# --- reporting ------------------------------------------------------------
+matplotlib>=3.11.1
+openpyxl>=3.1.5
+
+# --- configuration --------------------------------------------------------
+python-dotenv>=1.2.2   # loaded by src/config_env.py, not just main.py
+
+# --- external binaries (not Python packages, so not lockable here) ---------
+# - `claude` (Claude Code CLI): the qualitative layer runs through it,
+#   authenticated on a Pro/Max subscription via `claude setup-token`. See
+#   src/router/cli_client.py and src/router/cli_config.py; model IDs are
+#   deliberately not pinned there either. Verify with: claude --version
+# - `pdflatex`: only for the PDF export (src/exporters/pdf_exporter.py); the
+#   markdown, JSON and Excel exports do not need it.

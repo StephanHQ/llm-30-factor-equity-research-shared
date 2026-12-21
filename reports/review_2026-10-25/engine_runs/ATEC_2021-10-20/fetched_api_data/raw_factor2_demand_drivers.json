@@ -1,0 +1,10 @@
+{
+  "as_of_date": "2021-10-20",
+  "elderly_population_growth_yoy_pct": 2.97,
+  "elderly_population_growth_provenance": "REAL",
+  "internet_penetration_yoy_pp": 6.2,
+  "internet_penetration_provenance": "REAL",
+  "defense_spending_yoy_pct": 3.64,
+  "defense_spending_provenance": "REAL",
+  "indicator_source": "World Bank Open Data API (SP.POP.65UP.TO, IT.NET.USER.ZS) + FRED (FDEFX)"
+}

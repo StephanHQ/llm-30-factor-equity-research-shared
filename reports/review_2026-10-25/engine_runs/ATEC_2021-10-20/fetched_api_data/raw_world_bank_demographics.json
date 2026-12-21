@@ -1,0 +1,9 @@
+{
+  "population_growth_country": "US",
+  "population_growth_rate_pct": 0.408543376643957,
+  "population_growth_provenance": "REAL",
+  "gov_expenditure_country": "US",
+  "gov_expenditure_pct_gdp": 31.7966159134937,
+  "gov_expenditure_provenance": "REAL",
+  "indicator_source": "World Bank Open Data API (SP.POP.GROW & GC.XPN.TOTL.GD.ZS)"
+}

@@ -1,0 +1,61 @@
+{
+ "_about": "The audit of 2026-11-25 (after the two-reader evaluation), kept by tests/test_model_text_audit.py. Each entry was read against his method and theory (course-pdf-34, the theory chapters) and the six held-out cases (course-pdf-36 to 41). Add an entry only after that reading: a case's reading, conduct, industry or answer stated as a rule or credited to Homm is taken out, never listed here.",
+ "homm_sentences": [
+  "\"data_wanted\": the data that would most change this step's conclusion and that you did not have -- up to three items, each {\"data\": \"the specific series, document or figure, named so that it could be fetched\", \"question\": \"which of Homm's questions for this step it would answer\", \"status\": \"MISSING\" (nothing in the inputs stands for it) or \"UNAVAILABLE\" (the inputs name it but read UNAVAILABLE)}; [] when nothing you lacked would change it",
+  ") -- the half of Homm's question about achieving the return at less risk than the index",
+  "Category grouping in Homm 30-factor framework",
+  "Do NOT silently reclassify it and do NOT attribute a different phase to Homm's framework.",
+  "Everything the step was given comes first: Homm's method for the step with the values this engine measured, then the dossier.",
+  "Exact Homm Factor ID: 'Factor 1' through 'Factor 20', or 'Point 21' through 'Point 30'",
+  "HOW TO READ THIS: this factor is Homm's \"Where is money flowing now and in the near future?\" -- it is about where money is actually flowing: to the analysed industry or away from it, beside the industry's multiples (above); the money supply the central banks control \"plays a large role in the stock markets\" (p.11) and is the backdrop to those flows -- read the real monetary-liquidity composite as that backdrop and the fund flows as the industry's share of it.",
+  "Homm answers this one with Porter's five forces and his own additions -- market share, brand, switching costs, network effects, first-mover advantage, supplier and buyer power, substitutes, barriers to entry -- and no margin ratio answers any of them.",
+  "Homm asks 'Do I have a legal information edge?' -- do I understand this investment better than others, and did I legally acquire information they do not have.",
+  "Homm counts it in the industry's favour only when flows are favourable AND multiples are low enough to re-rate.",
+  "Homm counts profit development as one success factor and the lesser one; a company's margin is a symptom, not the industry's success factor.",
+  "Homm's point here is falsification, not confirmation -- a thesis that survives a weak counter-case has not been tested, and saying 'no contradiction found' is not the same as having looked.",
+  "Homm's point here is falsification, not confirmation.",
+  "Homm's question here is what the INDUSTRY's actual core success factors are and which way their momentum is moving -- across his five categories (sector, industry, country, politics, currency).",
+  "Homm's step is 'insider action, accounting quality, transparency and corporate culture', and three of those four are read from documents, not computed.",
+  "Homm's test here is Buffett's: would you buy this whole company at this price and hold it if the exchange closed for ten years?",
+  "Official Homm factor title (e.g.",
+  "Porter's five forces and Homm's additions: market share, brand, switching costs, network effects, first-mover advantage, supplier and buyer power, substitutes, barriers to entry.",
+  "Preismacht des Unternehmens (Porter 5 Forces plus Homm 5 Forces)",
+  "SOURCE DISCIPLINE: DO NOT cite Florian Homm, course PDFs, or the investment model as a source.",
+  "This is Florian Homm's \"Einleitung\": the short factual frame that precedes his 30 analytical steps.",
+  "Which of Homm's questions for the step it would answer",
+  "You are Florian Homm's Chief Quantitative Strategist conducting an autonomous Information Needs Assessment for stock: {ticker} ({company_name}, Sector: {sector}, Industry: {industry}).",
+  "You are Florian Homm's Senior Forensic Short-Seller Auditor.",
+  "You are a senior hedge fund strategist and equity analyst classifying a company into Florian Homm's investment categories, auditing its corporate lifecycle and discovering its forward catalysts according to his investment methodology.",
+  "You are an institutional hedge fund strategist specializing in Florian Homm's investment methodology.",
+  "You are answering Florian Homm's own analytical step",
+  "no Homm method entry for step",
+  "the Buffett test in Homm's own words: would you buy the whole company if the exchange closed for ten years?",
+  "the bottom-up payoff against a real stop: Homm requires at least 3:1 risk-adjusted.",
+  "whether the measured regime is a tailwind or a headwind FOR THIS INDUSTRY specifically -- Homm judges the industry's wind, not the market's.",
+  "| Step | Data | For which of Homm's questions | Status |"
+ ],
+ "case_citation_exceptions": [
+  {
+   "path": "src/router/prompts.py",
+   "line": "# Every case study in the course opens the same way (course-pdf-36 to 41): a",
+   "reason": "Chapter 2's design note: the layout every case study opens with (business description, key figures, customer and segment splits), not a conclusion; Chapter 2 is not one of the 30 steps. Reviewed 2026-11-25."
+  }
+ ],
+ "case_industry_words": {
+  "src/dal/autonomous_discovery.py": 20,
+  "src/dal/data_fetcher.py": 11,
+  "src/dal/listings.py": 2,
+  "src/dal/macro_regime.py": 10,
+  "src/dal/multi_asset_engine.py": 2,
+  "src/dal/policy_momentum.py": 1,
+  "src/dal/sec_text_fetcher.py": 1,
+  "src/router/prompts.py": 1,
+  "src/schemas/core.py": 1,
+  "src/screening/category_classifier.py": 1,
+  "src/screening/screener.py": 4,
+  "src/screening/universes.py": 6,
+  "src/workflows/macro/step_02_demographics.py": 11,
+  "src/workflows/macro/step_06_industry_success.py": 2,
+  "src/workflows/macro/step_09_government.py": 7
+ }
+}

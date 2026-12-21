@@ -1,0 +1,1116 @@
+{
+  "schema_version": 2,
+  "run_id": "29b8b69757df4392946293c261b991f0",
+  "started_at": "2026-11-13T23:22:27Z",
+  "finished_at": "2026-11-13T23:39:22Z",
+  "duration_seconds": 1014.4,
+  "listing": "LMT:XNYS",
+  "price_symbol": "LMT",
+  "analysis_date": "2021-02-11",
+  "as_of_date": "2021-02-11",
+  "anonymize": true,
+  "git_commit": "bc43b93a295d9f6a9792ac8e68af4d9a748ca588",
+  "git_branch": "HEAD",
+  "git_dirty": false,
+  "python_version": "3.14.6",
+  "platform": "macOS-26.4.1-arm64-arm-64bit-Mach-O",
+  "lock_sha256": "9c692a1b3b5c03c5a3b86035a1617bd09888d4bd60e53801c600fffd458e9835",
+  "lock_mismatches": [],
+  "cli_version": "2.1.296 (Claude Code)",
+  "configured_models": {
+    "model": "opus",
+    "effort": "xhigh"
+  },
+  "llm_calls": {
+    "llm_available": true,
+    "calls_attempted": 8,
+    "calls_succeeded": 8,
+    "calls_failed": 0,
+    "cache_hits": 74,
+    "estimated_cost_usd": 10.4782,
+    "cost_unreported_calls": 0,
+    "cache_read_tokens": 2790327,
+    "cache_write_tokens": 1002027,
+    "warned": []
+  },
+  "steps": [
+    {
+      "step_id": "Step1Archetype",
+      "tier": "default",
+      "prompt_sha256": "cfce199e6be5ce715ea19d34dc5d56353e12b7a3e8be0d71ae69c277a19a00ac",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Step1_5Discovery",
+      "tier": "default",
+      "prompt_sha256": "7aca067be4a8bba6e7e3082ad123cc68e808a7f1cd3180269e68821e615ab423",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 1",
+      "tier": "cheap",
+      "prompt_sha256": "fca7e971c0dcf124b9ad8c7fe2fbe4a692667bae1cb6507d8789e96d75aaff5e",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 1 check",
+      "tier": "cheap",
+      "prompt_sha256": "8e3cc9b47a504561e208c34d02c8c094173c7e187b97b0ab7d0e43f4d714c64d",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 1 redo",
+      "tier": "cheap",
+      "prompt_sha256": "27b872a67bb57ca6861fc91da11590d40be428e943cfb8f1b83e926cb3c9b5a9",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 1 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "c0f0678210b1899f5dd803d89b38fd622c995372e30318d6dbe68ea22304dabf",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 2",
+      "tier": "cheap",
+      "prompt_sha256": "a50d311f621393457dd516325c163453f850b3915c4d9b5ea66a4695b6112a36",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 2 check",
+      "tier": "cheap",
+      "prompt_sha256": "9827e197b1490c79335733b843bde70af5d176c9c53e59f14bdd2a550861a030",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 2 redo",
+      "tier": "cheap",
+      "prompt_sha256": "dae97c528a254f2387428aae42314ba2a26c5d6e8bda90e80feeb498be563d20",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 2 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "f735e4fa877c8280ebdba6eb9b55190fff58f8fc6c82d8e680bb70f25fa2c683",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 3",
+      "tier": "cheap",
+      "prompt_sha256": "c711fdcc2d58f3e9b598d77989f1225ad3a451b5ad8fa7c71005b2e30fe1abf4",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 3 check",
+      "tier": "cheap",
+      "prompt_sha256": "c513c02114f068ea4a9e54804239e2b0ce8f53c4dc04a136f0a72be8a50169e2",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 3 redo",
+      "tier": "cheap",
+      "prompt_sha256": "1bba7a7a2de4d9cc56439a4b00cbfa63bb0b73291c1d79b67a6223daf42228a0",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 3 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "b8e8aa0dcf6de49af212e0b81dbb73fc2bd064cf75c053970cc67afcca9f0979",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 4",
+      "tier": "cheap",
+      "prompt_sha256": "c6f101afe043eb64ce12bbdbd91d3d58e9bbc1fbf83ee51eb516d7fa68d5a844",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 4 check",
+      "tier": "cheap",
+      "prompt_sha256": "8e802326581adeaaad22290e2e68bf290881284340d8d2eadeb7aa5b690e8db8",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 4 redo",
+      "tier": "cheap",
+      "prompt_sha256": "67753fec8d652adc8ab4430756b406f9756d865a0089c65d380f5a8da61b4bcc",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 4 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "821ee75ec184565bdd9fd9c77d6af8770e39fa957cbac45fd98b912346de1b71",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 5",
+      "tier": "cheap",
+      "prompt_sha256": "a2e6265920bdf8c4ed6ae712ddb0bb4a9d02efd1c7385590fdd8bd695ffa23a8",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 5 check",
+      "tier": "cheap",
+      "prompt_sha256": "3c2f721828e2de4f3b06dbad54026f56a1ddf0b91f6ce7fbc804e7baee412680",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 5 redo",
+      "tier": "cheap",
+      "prompt_sha256": "392b177741b4327f1b097da83f5f98ddb24e2769f5863c98f4eeb0002d804d8f",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 5 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "ebec5e459d04a113ec7cbbe56dde67e714b1927f5758054d471d6e2fe5102360",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 6",
+      "tier": "default",
+      "prompt_sha256": "7f6251818c8d8e6560361ed3df6ebe0c121bdbee49c77eb5df81fa12b8f67d4e",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 6 check",
+      "tier": "default",
+      "prompt_sha256": "a5bb52cce181ad699373f23914f2b4750f170a17acb4b144bdb953f66e3331ba",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 6 redo",
+      "tier": "default",
+      "prompt_sha256": "5ebd37c17cb68d8a8851cce27d3a889b3a64dd42aaa5db2952a0915f5ff9a015",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 6 recheck",
+      "tier": "default",
+      "prompt_sha256": "fd5c20937ee8944a97a684f7eabee696ec2496dddc140e72313ca8bfb58aa53a",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 7",
+      "tier": "default",
+      "prompt_sha256": "b451100a622da417d0432e5c1dbf7492820d6fd5c88e83379416df43d49d26f7",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 7 check",
+      "tier": "default",
+      "prompt_sha256": "4796f872b93c5df47a091330afd56fa28f1c3a7bd4f4662961a3eb037ed928b4",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 7 redo",
+      "tier": "default",
+      "prompt_sha256": "36cacd231cda6f8f900e0c0edaec7ee8401135d9148235114c0884c6ea5248dc",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 7 recheck",
+      "tier": "default",
+      "prompt_sha256": "852753cb3480ae1ab9e03d04109aa78e8ebd27ef92b1e8dd35af8bef914eb553",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 8",
+      "tier": "cheap",
+      "prompt_sha256": "f5d9f0390c9e19772ca40aece98f75d85295f92e3df46374261f83c08d291369",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 8 check",
+      "tier": "cheap",
+      "prompt_sha256": "06e0831df17db62e4285086e56f6cbac60e8e90b8b551fc788f128441c3360b5",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 8 redo",
+      "tier": "cheap",
+      "prompt_sha256": "b4d65d1f40bf22728dea1e6355011398d713ff297888957073e7d964b3fc7a93",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 8 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "8f8ff3dc0c183b9441ec1a6cf21f6dfcaca78180d7c0c4dfd4a06e2b010ce736",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 9",
+      "tier": "cheap",
+      "prompt_sha256": "6ad97c00427c1d2a4a08ea26a11c4f46e13c9eb9c4936d438e442dcb6c53b96e",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 9 check",
+      "tier": "cheap",
+      "prompt_sha256": "7ca7fd2cc607af77ce343662bfe1c1bfb728c22d351dda7b409557d191526b7f",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 9 redo",
+      "tier": "cheap",
+      "prompt_sha256": "8200086a7ac11bb55d08c30c2670768e73180f67e08f4ec06111e42288ce2d82",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 9 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "f60007434011f5ba5e35fbe0a91fcfed38c240f396ce0228ee6baa4b579c2169",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 10",
+      "tier": "cheap",
+      "prompt_sha256": "8568920c9bed15c6c5144f3ca6f2b333fda38189fdb1f62a829f05b7712920c6",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 10 check",
+      "tier": "cheap",
+      "prompt_sha256": "048b2fb3d21036a7210fc1daffb3c3d03e645dbc62b377dd0a47cf69137c0455",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 10 redo",
+      "tier": "cheap",
+      "prompt_sha256": "23fef27b068af99a9ec1af316ed24b7b4090579ae918879307dc5db88d6a43a1",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 10 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "40e1899969cd9582cffc607e635090730cbea82d8fce6c455260f2630c806766",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 11",
+      "tier": "cheap",
+      "prompt_sha256": "c69e0710cda955d736b57214929a97d87fe411caf3ae36ac127d6f7a4578a17c",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 11 check",
+      "tier": "cheap",
+      "prompt_sha256": "9acbfd6a40bbd4a84c53536d62a5d69455107c93a9040600abc3cfab8000a2ad",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 11 redo",
+      "tier": "cheap",
+      "prompt_sha256": "3482f6abeae30287320d5310b7d40c121b19fd94a307cd3719aed3aa8ed2c42e",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 11 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "b4330d5c048079fdc136442308af0dcaeecf52741c7c71f6d01d8e21614b714c",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 12",
+      "tier": "cheap",
+      "prompt_sha256": "942a467257942ef213217f0497b1317f17ebc9ee2797128da8077c226cf3c4aa",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 12 check",
+      "tier": "cheap",
+      "prompt_sha256": "90ddbd08e1bbb5760cb05383b9a953abe1a16f98014813c1b7330618f79350d2",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 12 redo",
+      "tier": "cheap",
+      "prompt_sha256": "5d351c036b252f77182f2c21578844b6c5b048ef959e960fc2402c55772e766f",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 12 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "0ab0b9b3f047c9eedcb5be5392416da5958ebff44bbe73654492d68a0f1decb5",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 13",
+      "tier": "deep",
+      "prompt_sha256": "8ce7108df73dd9d2e1eba9ab9795f3133202bb3140570384023deafc039c0489",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 13 check",
+      "tier": "deep",
+      "prompt_sha256": "4a17fc8320fab73fbbebd40740575ff1f0efb693039dcd26b767366ba62c692d",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 13 redo",
+      "tier": "deep",
+      "prompt_sha256": "1880238a0ac1c9fc329a3f419d9b9b823cb843c7f734d63e5c1008869270f0df",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 13 recheck",
+      "tier": "deep",
+      "prompt_sha256": "487f84c057d31c399563a426ee6e0e39a31385a2090d0dd3a3a22525aa962ef5",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 14",
+      "tier": "cheap",
+      "prompt_sha256": "8d5fd2deb973d8f81e206b6b3b98f9d8ed1e982babf254af2d11035ea5b79eae",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 14 check",
+      "tier": "cheap",
+      "prompt_sha256": "7ae3f19d53a23ddd9f69537b09201c8a12313dbb58e433b8625ee4a88ba8f9a6",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 14 redo",
+      "tier": "cheap",
+      "prompt_sha256": "6442b31de176e7f87bbea3c9d94ad8aff7d59de430677f610b4db7fffcb68ecb",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 14 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "ba0252dc8f078fe2a7efc73fed9f6530c032bf49eb506b329b45f55744769eef",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 15",
+      "tier": "cheap",
+      "prompt_sha256": "fb1d6f5dadccc8dfd95ce8f67e14f35ca7fe764c5e129de6a4a435c517c671bd",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 15 check",
+      "tier": "cheap",
+      "prompt_sha256": "0a3a1fc6b91a81f02bbb545d21ef8309c71de730c1e9f5e495bccc9b8cc2c407",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 15 redo",
+      "tier": "cheap",
+      "prompt_sha256": "3c1539affed21577f010f6e0b653f09757a6a1178c5e2b9942894f9f806e3b1d",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 15 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "9752f048c4ee019bf53e38d6f51e806e9f63fd51b22665ddf77f6f8e5ef6664f",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 16",
+      "tier": "default",
+      "prompt_sha256": "0b75e049456c365f015b216fbcaf9d442db46a2a6c781bf94443eab00c622548",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 16 check",
+      "tier": "default",
+      "prompt_sha256": "05ac891251728c68ba5cce28e119ae7bc133fde6c265ea2fb746de9c45415ad8",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 16 redo",
+      "tier": "default",
+      "prompt_sha256": "9462f60e9e091e9cbaa2b51cd51bf43d8b1072d8c94dd2499b61e404f54dd2ff",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 16 recheck",
+      "tier": "default",
+      "prompt_sha256": "b1230f2241971f10e3fadb57babd2789817e4cc71e8d236f9ff01e9ef7f46dff",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 17",
+      "tier": "default",
+      "prompt_sha256": "4dfe9972dacfd5a4210ad6c7dac971129704f840d12fdbdc05cd41ac2e45c261",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 17 check",
+      "tier": "default",
+      "prompt_sha256": "24e87a7647f6123a4759458e75b0d452fdf77f1db0144c4ee42cca7fa0535b9f",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 17 redo",
+      "tier": "default",
+      "prompt_sha256": "7758999a122b8e686413a2e5eda8a9ad0e61532512d342ae40b2846c460431b8",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 17 recheck",
+      "tier": "default",
+      "prompt_sha256": "4850278a12fbb7a47842063988947804b3a72b83d5169b30e625eb1c538dbb45",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 18",
+      "tier": "cheap",
+      "prompt_sha256": "94a65b9535b122cc8190ab3cb84ecc6b56738f030ae126188becb149fc10e2f4",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 18 check",
+      "tier": "cheap",
+      "prompt_sha256": "79f882f83df9b022314dd4d44a2a39bbb0eb0dadbae299b102abcfaa3a76d4da",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 19",
+      "tier": "cheap",
+      "prompt_sha256": "dcf6a4654639b737aa5afdb69f175334e1b8c5d36c53acb0bebcfb07d708d119",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Factor 19 check",
+      "tier": "cheap",
+      "prompt_sha256": "bbb2fe14cdb0439142a81a604b476ab2a7539f1a05fc320ec916efc2788b8c4f",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 19 redo",
+      "tier": "cheap",
+      "prompt_sha256": "b15f97a4d33f3136075b576edbda071509e0df9c79aecae107b250747dbb6e8c",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 19 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "d84e16808bbf01b8e69641df43bf08afcd59b35dddf5da09e2dc943e3c621670",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 20",
+      "tier": "cheap",
+      "prompt_sha256": "20ee48c2cd145687c97b252156ec71b903a1797cc58a0dc0d5fffb17be157445",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 20 check",
+      "tier": "cheap",
+      "prompt_sha256": "5ca6523b0b86f1e7f106785ff4e263f077ca0d6b3cd3813aba0a135173dcb551",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 20 redo",
+      "tier": "cheap",
+      "prompt_sha256": "a10fac55b96363aa7b9fe786c0299fca9c70b757db2d1550238fa96f6b2e4e86",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Factor 20 recheck",
+      "tier": "cheap",
+      "prompt_sha256": "bc84171cff77ff02af6414f818ceec151340566c23152dd57569f56013d9dd9a",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "step_id": "Forensic",
+      "tier": "default",
+      "prompt_sha256": "4b72b9061d1cbc2b450583043a2506899085f04267fe022ce1e3453177ee3b89",
+      "source": "cache",
+      "attempts": 1,
+      "models": null
+    },
+    {
+      "step_id": "Chapter2",
+      "tier": "cheap",
+      "prompt_sha256": "02bea5d1152eb5326484aa5a7dcec95097e5e5469bbaee027df441e4451e3c33",
+      "source": "model",
+      "attempts": 1,
+      "models": [
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ]
+    }
+  ],
+  "input_provenance": {
+    "market": {
+      "beta_provenance": "OLS_VS_SPY_DAILY",
+      "commodity_cost_data_provenance": "UNAVAILABLE",
+      "commodity_spot_price_provenance": "UNAVAILABLE",
+      "comparison_fund_provenance": "SEC_NPORT_HOLDINGS",
+      "debt_to_gdp_provenance": "REAL",
+      "dividend_yield_provenance": "REAL_SEC_XBRL_TRAILING_FRACTION",
+      "enterprise_value_provenance": "SEC_EDGAR_XBRL",
+      "forward_pe_provenance": "TRAILING_PROXY_NOT_FORWARD_CONSENSUS",
+      "historical_5y_median_ev_ebitda_provenance": "SEC_EDGAR_XBRL",
+      "historical_5y_median_pb_provenance": "SEC_EDGAR_XBRL",
+      "historical_5y_median_ps_provenance": "SEC_EDGAR_XBRL",
+      "industry_fund_flow_provenance": "SEC_NPORT",
+      "industry_ps_history_provenance": "SEC_EDGAR_XBRL",
+      "insider_activity_provenance": "SEC_EDGAR_FORM4",
+      "insider_register_provenance": "UNAVAILABLE",
+      "market_cap_provenance": "SEC_EDGAR_XBRL",
+      "market_data_provenance": "YAHOO_PRICE_HISTORY",
+      "military_expenditure_provenance": "REAL",
+      "options_implied_volatility_provenance": "UNAVAILABLE",
+      "order_backlog_provenance": "SEC_XBRL_REMAINING_PERFORMANCE_OBLIGATION",
+      "peer_median_ev_ebitda_provenance": "SEC_EDGAR_XBRL",
+      "peer_median_pb_provenance": "SEC_EDGAR_XBRL",
+      "peer_median_pe_provenance": "SEC_EDGAR_XBRL",
+      "peer_median_ps_provenance": "SEC_EDGAR_XBRL",
+      "peer_operating_margins_provenance": "SEC_EDGAR_XBRL",
+      "peer_rows_provenance": "SEC_EDGAR_XBRL (peers found at the date)",
+      "policy_momentum_provenance": "REAL_FEDERAL_REGISTER+USASPENDING+POLITICAL_CONTROL+SPENDING_RECORD",
+      "price_to_sales_provenance": "SEC_EDGAR_XBRL",
+      "sector_10y_yield_beta_provenance": "REAL",
+      "sector_10y_yield_correlation_provenance": "REAL",
+      "sector_cpi_beta_provenance": "REAL",
+      "sector_cpi_correlation_provenance": "REAL",
+      "sector_etf_1y_return_provenance": "YAHOO_PRICE_HISTORY",
+      "sector_etf_market_beta_provenance": "OLS_VS_SPY_WEEKLY",
+      "sector_gdp_beta_provenance": "REAL",
+      "sector_gdp_correlation_provenance": "REAL",
+      "sector_industry_provenance": "YAHOO_PROFILE_TODAY",
+      "sector_m2_beta_provenance": "REAL",
+      "sector_m2_correlation_provenance": "REAL",
+      "sector_sentiment_beta_provenance": "REAL",
+      "sector_sentiment_correlation_provenance": "REAL",
+      "shares_outstanding_provenance": "SEC_EDGAR_XBRL",
+      "spy_1y_return_provenance": "YAHOO_PRICE_HISTORY",
+      "valuation_history_provenance": "SEC_EDGAR_XBRL"
+    },
+    "financials": {
+      "amortization_of_intangibles_provenance": "SEC_EDGAR_XBRL",
+      "beneish_m_score_provenance": "UNAVAILABLE",
+      "cash_and_equivalents_provenance": "SEC_EDGAR_XBRL",
+      "cash_to_debt_ratio_provenance": "SEC_EDGAR_XBRL",
+      "cfroi_pct_provenance": "SEC_EDGAR_XBRL",
+      "currency_conversion_provenance": "SAME_CURRENCY",
+      "current_ratio_provenance": "SEC_EDGAR_XBRL",
+      "debt_to_equity_ratio_provenance": "SEC_EDGAR_XBRL",
+      "equity_method_investments_provenance": "SEC_EDGAR_XBRL",
+      "forward_eps_growth_3yr_provenance": "TRAILING_PROXY_NOT_FORWARD_CONSENSUS",
+      "fundamentals_data_provenance": "SEC_EDGAR_XBRL",
+      "gross_profit_provenance": "SEC_EDGAR_XBRL",
+      "historical_fcf_margin_series_provenance": "SEC_EDGAR_XBRL",
+      "historical_gross_margin_series_provenance": "SEC_EDGAR_XBRL",
+      "historical_total_debt_series_provenance": "SEC_EDGAR_XBRL",
+      "insider_activity_provenance": "SEC_EDGAR_FORM4",
+      "interest_expense_provenance": "SEC_EDGAR_XBRL",
+      "net_fixed_assets_provenance": "SEC_EDGAR_XBRL",
+      "noncontrolling_interest_provenance": "SEC_EDGAR_XBRL",
+      "noncurrent_marketable_securities_provenance": "UNAVAILABLE",
+      "operating_working_capital_provenance": "SEC_EDGAR_XBRL",
+      "preferred_stock_provenance": "UNAVAILABLE",
+      "qualitative_ip_data_provenance": "UNAVAILABLE",
+      "real_estate_investment_property_net_provenance": "UNAVAILABLE",
+      "research_and_development_provenance": "SEC_EDGAR_XBRL",
+      "revenue_growth_yoy_pct_provenance": "SEC_EDGAR_XBRL",
+      "roic_pct_provenance": "SEC_EDGAR_XBRL",
+      "segment_operating_profit_provenance": "SEC_XBRL_FILING",
+      "short_term_investments_provenance": "UNAVAILABLE",
+      "total_debt_provenance": "SEC_EDGAR_XBRL",
+      "total_dividends_paid_provenance": "SEC_EDGAR_XBRL",
+      "total_liabilities_provenance": "SEC_EDGAR_XBRL",
+      "wacc_pct_provenance": "CAPM_MARKET_WEIGHTS"
+    },
+    "macro": {
+      "buffett_ratio_provenance": "REAL",
+      "buffett_ratio_zscore_provenance": "REAL",
+      "business_inventory_provenance": "REAL",
+      "carbon_price_provenance": "UNAVAILABLE",
+      "central_bank_projections_provenance": "REAL",
+      "commodity_index_yoy_provenance": "REAL",
+      "consumer_sentiment_provenance": "REAL",
+      "corporate_profit_provenance": "REAL",
+      "cpi_inflation_rate_provenance": "REAL",
+      "credit_cycle_provenance": "REAL",
+      "defense_spending_provenance": "REAL",
+      "eci_yoy_provenance": "REAL",
+      "elderly_population_growth_provenance": "REAL",
+      "fed_funds_change_yoy_provenance": "REAL",
+      "fed_funds_rate_provenance": "REAL",
+      "fed_funds_zscore_provenance": "REAL",
+      "fiscal_deficit_provenance": "REAL",
+      "gdp_growth_rate_provenance": "REAL",
+      "gov_expenditure_provenance": "REAL",
+      "government_finance_provenance": "REAL",
+      "green_subsidy_proxy_provenance": "REAL",
+      "internet_penetration_provenance": "REAL",
+      "leading_indicators_provenance": "REAL",
+      "m2_money_supply_yoy_provenance": "REAL",
+      "market_drawdown_history_provenance": "REAL",
+      "population_growth_provenance": "REAL",
+      "q_ratio_provenance": "REAL",
+      "q_ratio_zscore_provenance": "REAL",
+      "recession_probability_provenance": "REAL",
+      "regime_provenance": "REAL",
+      "shiller_cape_pe_provenance": "REAL",
+      "shiller_cape_zscore_provenance": "REAL",
+      "sp500_dividend_yield_zscore_provenance": "REAL",
+      "sp500_pe_ratio_provenance": "REAL",
+      "vix_index_provenance": "REAL",
+      "yield_spread_10y_2y_provenance": "REAL"
+    }
+  },
+  "documents": [
+    {
+      "form": "10-K",
+      "filed": "2021-01-28",
+      "accession": "0000936468-21-000013",
+      "document": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646821000013/lmt-20201231.htm",
+      "chars": 496662,
+      "sha256": "d09dd5dfd2ac2b9e4ec8875e755860b731956f4577bea14c478fa953e5819ef7"
+    },
+    {
+      "form": "DEF 14A",
+      "filed": "2020-03-11",
+      "accession": "0000936468-20-000024",
+      "document": "DEF 14A",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646820000024/lockheedmartin2020proxy.htm",
+      "chars": 413687,
+      "sha256": "101096bd6d841fd3ad0e97e98a924f7e8e52c91e892222f94b35f0e2de548777"
+    },
+    {
+      "form": "8-K",
+      "filed": "2020-03-16",
+      "accession": "0000936468-20-000029",
+      "document": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646820000029/lmt8k031620.htm",
+      "chars": 10915,
+      "sha256": "7e903aa71677784e353dc38ae881826082ba792a556e6dcfdbf150ef3298afd5"
+    },
+    {
+      "form": "8-K",
+      "filed": "2020-03-16",
+      "accession": "0000936468-20-000029",
+      "document": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646820000029/ex991form8k031620.htm",
+      "chars": 5447,
+      "sha256": "5399bb8b809e6a2c19478832697678bf3f3393335b862acd81e1143d71716d95"
+    },
+    {
+      "form": "8-K",
+      "filed": "2020-04-09",
+      "accession": "0000936468-20-000037",
+      "document": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646820000037/lmt8k040820.htm",
+      "chars": 3668,
+      "sha256": "c5a51c6431e20af9b55b5e3e7f892143c93d85cb46a400f6f093dfecdc96d969"
+    },
+    {
+      "form": "8-K",
+      "filed": "2020-04-21",
+      "accession": "0000936468-20-000041",
+      "document": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646820000041/lmt8kq12020.htm",
+      "chars": 3047,
+      "sha256": "b502449ce6dd3f8d211f842e92ccafed264f366375d4d154fbb890fdf0852df0"
+    },
+    {
+      "form": "8-K",
+      "filed": "2020-04-21",
+      "accession": "0000936468-20-000041",
+      "document": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646820000041/ex991q12020.htm",
+      "chars": 43744,
+      "sha256": "917e43d2a9dac2a2fb9db5304f9655563859e7f555f730000691b6d4d384b23a"
+    },
+    {
+      "form": "8-K",
+      "filed": "2020-04-23",
+      "accession": "0000936468-20-000059",
+      "document": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646820000059/lmt8k042320.htm",
+      "chars": 7365,
+      "sha256": "dbfb0649869f869e5c46441a03606d3e60185b7b6009f9e1ac306053aa18cbdd"
+    },
+    {
+      "form": "8-K",
+      "filed": "2020-05-19",
+      "accession": "0000936468-20-000092",
+      "document": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646820000092/wfx-20200515.htm",
+      "chars": 5298,
+      "sha256": "a90a26202d3bed80d84ea537936805dd11bda002db428ad111212c07e607585a"
+    },
+    {
+      "form": "8-K",
+      "filed": "2020-07-21",
+      "accession": "0000936468-20-000113",
+      "document": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646820000113/lmt-20200721.htm",
+      "chars": 3046,
+      "sha256": "eaa009147f4d1aea17b3b81798658405d632c9139bb529e9364f4bbfb295ba11"
+    },
+    {
+      "form": "8-K",
+      "filed": "2020-07-21",
+      "accession": "0000936468-20-000113",
+      "document": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646820000113/ex991q22020.htm",
+      "chars": 44207,
+      "sha256": "7069588e8d3299f8500e42b667dc79723b697730da7006dd603d0f9dc5e0e4cf"
+    },
+    {
+      "form": "8-K",
+      "filed": "2020-10-20",
+      "accession": "0000936468-20-000120",
+      "document": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646820000120/lmt-20201020.htm",
+      "chars": 3066,
+      "sha256": "e730af24718a5f74e9a4b7a5da970e1f905b280f403fa1c39033185ea928f2cf"
+    },
+    {
+      "form": "8-K",
+      "filed": "2020-10-20",
+      "accession": "0000936468-20-000120",
+      "document": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646820000120/ex991q32020.htm",
+      "chars": 48343,
+      "sha256": "bfcc840ed9ba8c4101485c3610bd5e53c3725d1e4a3020cf9639e81cd1cf3fae"
+    },
+    {
+      "form": "8-K",
+      "filed": "2020-11-16",
+      "accession": "0000936468-20-000146",
+      "document": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646820000146/wk-20201116.htm",
+      "chars": 2956,
+      "sha256": "606463fd3d15cd34447961af7bc45ae249c9e24e544a22d016c02463f7b256bc"
+    },
+    {
+      "form": "8-K",
+      "filed": "2020-12-21",
+      "accession": "0000936468-20-000150",
+      "document": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646820000150/wk-20201220.htm",
+      "chars": 16715,
+      "sha256": "fb0b582439a0ffa0dc1db2b815d6ebdcb06cdd6d24e32ed88a737c91c342ff1e"
+    },
+    {
+      "form": "8-K",
+      "filed": "2020-12-21",
+      "accession": "0000936468-20-000150",
+      "document": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646820000150/ex991pressrelease.htm",
+      "chars": 8148,
+      "sha256": "b3c720e12cca4581bfbcb1f0fdc9095e78578473fe7dff11bc22fd1270a64732"
+    },
+    {
+      "form": "8-K",
+      "filed": "2020-12-21",
+      "accession": "0000936468-20-000150",
+      "document": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646820000150/exhibit992investorpresen.htm",
+      "chars": 5943,
+      "sha256": "cf20c44872d0ec12a60ba51e596233df3dd6ed9787ae1e763842380d8b559e61"
+    },
+    {
+      "form": "8-K",
+      "filed": "2021-01-04",
+      "accession": "0000936468-21-000003",
+      "document": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646821000003/wk-20210101.htm",
+      "chars": 2970,
+      "sha256": "610d76d1cd2503c8fcfe155d742d52adc4725a2c6253740deb18ed295194266e"
+    },
+    {
+      "form": "8-K",
+      "filed": "2021-01-26",
+      "accession": "0000936468-21-000009",
+      "document": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646821000009/lmt-20210126.htm",
+      "chars": 3082,
+      "sha256": "e379c5d22b248ca0a11943b669613194387b9525ba3054b21753bc373d47ecd2"
+    },
+    {
+      "form": "8-K",
+      "filed": "2021-01-26",
+      "accession": "0000936468-21-000009",
+      "document": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646821000009/ex991q42020.htm",
+      "chars": 57673,
+      "sha256": "196af0b175555437cade9259e5ff6609ae4dabbcfaf20f74731b6824417e9330"
+    },
+    {
+      "form": "8-K",
+      "filed": "2021-01-29",
+      "accession": "0000936468-21-000017",
+      "document": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646821000017/wk-20210128.htm",
+      "chars": 5654,
+      "sha256": "a0389dce065c22cfc3cbffabb1e8fe4dc9dc75a6c2750f88b7b2c6b5f176a7a9"
+    }
+  ],
+  "fred_series_basis": {
+    "A191RL1Q225SBEA": "as published on the date (ALFRED)",
+    "ADEFNO": "as published on the date (ALFRED)",
+    "BAA10Y": "as published on the date (ALFRED)",
+    "BUSINV": "as published on the date (ALFRED)",
+    "CP": "as published on the date (ALFRED)",
+    "CPIAUCSL": "as published on the date (ALFRED)",
+    "DGS10": "as published on the date (ALFRED)",
+    "DRTSCILM": "as published on the date (ALFRED)",
+    "ECIALLCIV": "as published on the date (ALFRED)",
+    "FDEFX": "as published on the date (ALFRED)",
+    "FEDFUNDS": "as published on the date (ALFRED)",
+    "FYFSGDA188S": "as published on the date (ALFRED)",
+    "GDP": "as published on the date (ALFRED)",
+    "GGGDTAUSA188N": "as published on the date (ALFRED)",
+    "GGNLBADEA188N": "as published on the date (ALFRED)",
+    "GGNLBAESA188N": "as published on the date (ALFRED)",
+    "GGNLBAFRA188N": "as published on the date (ALFRED)",
+    "GGNLBAITA188N": "as published on the date (ALFRED)",
+    "GGNLBAJPA188N": "as published on the date (ALFRED)",
+    "GGNLBAUSA188N": "as published on the date (ALFRED)",
+    "GGNLBAXMA188N": "today's FRED file, period-end rule (ALFRED has no vintage of it on that day)",
+    "HOUST": "as published on the date (ALFRED)",
+    "ISRATIO": "as published on the date (ALFRED)",
+    "M2SL": "as published on the date (ALFRED)",
+    "M2V": "as published on the date (ALFRED)",
+    "MTSDS133FMS": "as published on the date (ALFRED)",
+    "NBUSBIS": "as published on the date (ALFRED)",
+    "NCBEILQ027S": "as published on the date (ALFRED)",
+    "NEWORDER": "as published on the date (ALFRED)",
+    "NFCI": "as published on the date (ALFRED)",
+    "PPIACO": "as published on the date (ALFRED)",
+    "QDEGAM770A": "as published on the date (ALFRED)",
+    "QESGAM770A": "as published on the date (ALFRED)",
+    "QFRGAM770A": "as published on the date (ALFRED)",
+    "QITGAM770A": "as published on the date (ALFRED)",
+    "QJPGAM770A": "as published on the date (ALFRED)",
+    "QUSGAM770A": "as published on the date (ALFRED)",
+    "QUSHAM770A": "as published on the date (ALFRED)",
+    "QUSPAM770A": "as published on the date (ALFRED)",
+    "QXMGAM770A": "as published on the date (ALFRED)",
+    "RECPROUSM156N": "as published on the date (ALFRED)",
+    "T10Y2Y": "as published on the date (ALFRED)",
+    "TABSNNCB": "as published on the date (ALFRED)",
+    "TLBSNNCB": "as published on the date (ALFRED)",
+    "TLPWRCONS": "as published on the date (ALFRED)",
+    "UMCSENT": "as published on the date (ALFRED)",
+    "UNRATE": "as published on the date (ALFRED)",
+    "USREC": "as published on the date (ALFRED)",
+    "WALCL": "as published on the date (ALFRED)"
+  },
+  "run_status": "COMPLETE",
+  "coverage": {
+    "evaluated": 20,
+    "not_computable": 0,
+    "not_evaluable": 0,
+    "incomplete": 0,
+    "unrecorded": 0,
+    "check_flagged": 17,
+    "check_resolved": 2,
+    "check_passed": 1
+  },
+  "provider_outages": [],
+  "outputs": {
+    "charts/LMT_insider_trades.pdf": "9788885c6e19e64b14c9a9c6f84dd61aa32366d95857fd11c74de18506adbeb8",
+    "fetched_api_data/financial_statements.json": "569d8e95c7a7658d0899b29176c67c4f80764869e24491ac50f1e5c12fcb9ddb",
+    "fetched_api_data/index.md": "f548f4e52480450a3f2c8d6a40c69c7a1c3e3c2b7459203b730c80ecf5c42fe6",
+    "fetched_api_data/macro_data.json": "f69fa4d14655a3bf12c2b3e940963c75e57c404631ea385db04045f66f9489fe",
+    "fetched_api_data/market_data.json": "396af251b6ca4b1ba1418ecc217d735aed5f57cf64a8186bd07d3156a67e199d",
+    "fetched_api_data/raw_factor2_demand_drivers.json": "4303490f230ea1d3c51e9a884bb990854b8cf6d6773ac211e3e6235a7172f91d",
+    "fetched_api_data/raw_fred_macro_payload.json": "f69fa4d14655a3bf12c2b3e940963c75e57c404631ea385db04045f66f9489fe",
+    "fetched_api_data/raw_macro_regime.json": "845b944d3a30517ea5fd03fdf684ba9bebeb11b760fc09e084ca76e530bfed63",
+    "fetched_api_data/raw_sec_edgar_financials.json": "569d8e95c7a7658d0899b29176c67c4f80764869e24491ac50f1e5c12fcb9ddb",
+    "fetched_api_data/raw_world_bank_demographics.json": "75b5e2c6c18cc2949111766115b539ff86c8b9c4e3c535b7225ec469231ecd4e",
+    "fetched_api_data/raw_yfinance_info_LMT.json": "2dd3195187244d1b56f2ca3f3427f3e3acbb06d09db71606c41c31a4a5981155",
+    "fetched_api_data/raw_yfinance_market_payload.json": "508a5916a0afb9aaec3bcb003fc828fcb4296df55ed1963ea05da8dcb04a0dee",
+    "full_report.md": "b8dd734b773441fe6ce5a1687ed712a62e68e6891ab74f421c7125aace87a567",
+    "homm_30_factor_LMT_report.aux": "3e681556a7265d5116d51df1a1d517a0760055390fed3d6a85e47784a5eceaf2",
+    "homm_30_factor_LMT_report.log": "578d125f7f125534b4ba60063f929e53088be9b7f0f6d79623b96b8170b3b515",
+    "homm_30_factor_LMT_report.out": "82cfc9248ebbf2ae69bd1067c1d8fb5c209675342959bdc8f35461d2b39c1c17",
+    "homm_30_factor_LMT_report.pdf": "f0130bf8a5c24e37c727639ac6c060a81ab5ab41ba16816b47dedde451ee5bcd",
+    "homm_30_factor_LMT_report.tex": "98aefd31db36019580b1496da5d303a9d2a0015b697dd75ed6e33b404d38389e",
+    "homm_30_factor_LMT_report.toc": "1fa11580f69419593b5dca5a9d37ab85fe8de448cbd7a1215fda83b812aaf93f",
+    "homm_30_factor_LMT_scoring.xlsx": "766d9d567d3ce6913833e23c238741c62ec988ed2a5b244d55216b1da6868716",
+    "report_data.json": "4afc192f30eb2ae0da4e8f8fc64f8d5f9d0cf4a7a2094cea78e9128526d45c90"
+  }
+}
